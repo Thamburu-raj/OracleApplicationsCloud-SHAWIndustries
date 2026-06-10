@@ -1,0 +1,338 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="fe1b0b42-ea52-4148-adf8-3c41799263b7"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="ProcurementTab"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<validationitem
+		action="AttributeEqual"
+		duration="100ms"
+		enabled="True"
+		optional="False"
+		searchpropertyid="4e311025-ce0f-48bc-84a1-974e635186cd"
+		similarity="1">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="d9376f7e-9e30-45ee-b633-fb355d3e9e59"
+			sourcename="ElementTree">
+				<element
+				capabilities="webelement, atag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="0"
+				prefcap="atag"
+				rect="1114,486,145,33"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						flat-tabs-text
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						True
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="id"
+					type="System.String">
+						groupNode_procurement
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+						Procurement
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						flat-tabs-text
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						a
+					</attribute>
+					<attribute
+					name="href"
+					type="System.String">
+						https://shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome?_afrLoop=3770505370628791&amp;fnd=%3B%3B%3B%3Bfalse%3B256%3B%3B%3B&amp;_adf.ctrl-state=17b3i2db25_393#
+					</attribute>
+					<attribute
+					name="name"
+					type="System.String">
+						groupNode_procurement
+					</attribute>
+					<attribute
+					name="tabindex"
+					type="System.String">
+						-1
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="data-index"
+					readonly="False"
+					type="System.String">
+						19
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//a[#'groupNode_procurement']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="3375af6d-9853-400e-aefa-f751e6182d19">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCABOAZ4DASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwChRRRW
+hyhRRRTAKKKKQBRRRQMKKKKBBRRQKADNFFFABRRRQAUUUUwFpKKKACiiigApwxTaWgAoopKAF4op
+KWgApKUnNJQAtJRRQAUUUUAFLSUUAFLRnikoAWkoooAKWkpR70gEopSPSkpgFFFFACg4peKbRQAt
+JRRQAUUtJQAUUUUhhRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKDRWerb1EFFFLT5ZdwsxK
+PwopaOWXcLMSjNLSUcsu4WYUUUUcsu4WYUUUUcsu4WYUUUUcsu4WYUUUUcsu4WYUUUtHLLuFmJRR
+QKWqa1DqFLSUVqMWkpaKAEopaQjmkAUUUUAFFFFMBaSiigAooooAKKKKQE0drJJJJGu0tH15684p
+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
+			</helperscreenshot>
+			<matchname>
+				InnerText
+			</matchname>
+			<matchvalue>
+				Procurement
+			</matchvalue>
+		</validationitem>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="36427c73-7bee-441c-a4da-5a1c9fdd4d74"
+		sx="1205"
+		sy="506"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="d9376f7e-9e30-45ee-b633-fb355d3e9e59"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, atag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="0"
+				prefcap="atag"
+				rect="1114,486,145,33"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						flat-tabs-text
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						True
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="id"
+					type="System.String">
+						groupNode_procurement
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+						Procurement
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						flat-tabs-text
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						a
+					</attribute>
+					<attribute
+					name="href"
+					type="System.String">
+						https://shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome?_afrLoop=3770505370628791&amp;fnd=%3B%3B%3B%3Bfalse%3B256%3B%3B%3B&amp;_adf.ctrl-state=17b3i2db25_393#
+					</attribute>
+					<attribute
+					name="name"
+					type="System.String">
+						groupNode_procurement
+					</attribute>
+					<attribute
+					name="tabindex"
+					type="System.String">
+						-1
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="data-index"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//a[#'groupNode_procurement']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="9395782f-77b4-4359-842f-da639120271b">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCABOAZ4DASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwChRRRW
+hyhRRRTAKKKKQBRRRQMKKKKBBRRQKADNFFFABRRRQAUUUUwFpKKKACiiigApwxTaWgAoopKAF4op
+KWgApKUnNJQAtJRRQAUUUUAFLSUUAFLRnikoAWkoooAKWkpR70gEopSPSkpgFFFFACg4peKbRQAt
+JRRQAUUtJQAUUUUhhRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKz95t6nX+7hTi3G7d+r
+7hRRS0+WXcn2tL/n3+LEo/Cilo5Zdw9rS/59/ixKM0tJRyy7h7Wl/wA+/wAWFFFFHLLuHtaX/Pv8
+WFFFFHLLuHtaX/Pv8WFFFFHLLuHtaX/Pv8WFFFFHLLuHtaX/AD7/ABYUUUtHLLuHtaX/AD7/ABYl
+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
+AUDNBBozQTTA/9k=
+			</helperscreenshot>
+		</mouseitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		ProcurementTab.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

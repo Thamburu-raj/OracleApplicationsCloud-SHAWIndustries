@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="1.92s"
+		durationms="1919"
+		type="root"
+		rid="29b73fccc9c1465"
+		totalerrorcount="1"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="03-06-2026 13:07:15"
+		timestampiso="2026-06-03T07:37:15"
+		endtime="03-06-2026 13:07:17"
+		timeoutfactor="1"
+		runid=""
+		sutversion="">
+		<detail>
+			Ranorex Testscript
+		</detail>
+		<item
+			timeRelativeToTestSuiteStartTime="00:01.911"
+			timeRelativeToTestModuleStartTime="00:01.911"
+			timeWallClock="13:07:17"
+			time="00:01.911"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:02.002"
+			timeRelativeToTestModuleStartTime="00:02.002"
+			timeWallClock="13:07:17"
+			time="00:02.002"
+			level="Failure"
+			category="Module"
+			errimg="images_Requisit_74b3fae2\Requisit_74b3fae2_1e99cd95_trace.jpg"
+			errthumb="images_Requisit_74b3fae2\Requisit_74b3fae2_1e99cd95_trace_thumb.jpg">
+			<message>
+				Thread was being aborted.
+			</message>
+			<metainfo
+				stacktrace="   at System.Windows.Forms.ToolStripManager.get_ToolStrips()
+   at System.Windows.Forms.ToolStrip..ctor()
+   at System.Windows.Forms.ToolStripDropDown..ctor()
+   at System.Windows.Forms.ToolStripDropDownMenu..ctor()
+   at System.Windows.Forms.ContextMenuStrip..ctor(IContainer container)
+   at Ranorex.Controls.AboutBox.InitializeComponent()
+   at Ranorex.Controls.AboutBox..ctor()
+   at Ranorex.Core.ElementEngine.CheckTrial(Boolean verbose, AuthenticatedLicense nodeLockedLicense, Boolean isLimitedTrial)
+   at Ranorex.Core.ElementEngine.CheckMachineLicense(Boolean verbose, AuthenticatedLicense nodeLockedLicense, NodeLockedLicenseStatus nodeLockedStatus)
+   at Ranorex.Core.ElementEngine.CheckLicense(Boolean verbose)
+   at Ranorex.Core.ElementEngine.AssertLicense()
+   at Ranorex.Core.ElementEngine..ctor()
+   at Ranorex.Core.ElementEngine.get_Instance()
+   at Ranorex.Core.Testing.TestModuleRunner.RunStandalone(ITestModule module, String reportFilename, Boolean generateReport, String standaloneModuleName, CaseInsensitiveString guid)"
+				loglvl="Failure">
+			</metainfo>
+		</item>
+	</activity>
+</report>

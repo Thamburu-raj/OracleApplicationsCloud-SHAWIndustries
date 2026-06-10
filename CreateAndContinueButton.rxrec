@@ -1,0 +1,226 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="b5ea5d62-3e0f-4fb2-8c8d-fd79ac3d824d"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="CreateAndContinueButton"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+		<var
+		id="824cead5-f89c-4528-aca8-fdb3867f4a31"
+		name="RequisitionId">
+		</var>
+	</variables>
+	<recorditems>
+		<WaitForRecordItem
+		enabled="True"
+		optional="False"
+		searchpropertyid="d5df9c19-2585-486a-bcab-7b444f9476a1"
+		waitaction="Exists"
+		waittimeout="7000ms">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="7993535e-c499-408e-b8e3-806a794e9c3f"
+			sourcename="ItemRecorderEditor">
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//tag[#'create-edit-req-line-form_h_primaryActionFromHeader_primaryActionCta']/?/?/div
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+		</WaitForRecordItem>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="e3ef9d95-c44a-4207-aef9-c09bb22b4cd7"
+		sx="1745"
+		sy="195"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="7993535e-c499-408e-b8e3-806a794e9c3f"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, divtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="0"
+				prefcap="divtag"
+				rect="1618,148,244,52"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						oj-button-label
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						oj-button-label
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						div
+					</attribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//tag[#'create-edit-req-line-form_h_primaryActionFromHeader_primaryActionCta']/?/?/div
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="37b10c91-87a1-405f-9c36-8cd6a413acb6">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCABoAdwDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDPoooq
+jIKKKKACiiigAooooAKKKKACingKiBmG4t0HbFHmL/zyT8z/AI0AMop/mL/zyT8z/jR5i/8APJPz
+P+NADKKf5i/88k/M/wCNHmL/AM8k/M/40AMop/mL/wA8k/M/40eYv/PJPzP+NADKKf5i/wDPJPzP
++NHmL/zyT8z/AI0AMop/mL/zyT8z/jR5i/8APJPzP+NADKKf5i/88k/M/wCNHmL/AM8k/M/40AMo
+pzqMBl6HsexptABRRVzS7Nb25MbsVUKWOOv+eamUrG1Kmqjd3ayuU6K6L+wbX/npN+Y/wo/sG1/5
+6TfmP8KXNLsX7Kl/P+H/AATnaK6L+wbX/npN+Y/wo/sG1/56TfmP8KOaXYPZUv5/w/4JztFdF/YN
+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
+OTuC9x/velVJ4pLeeSGUAOhwcHIPGf612BijOcoPmYOfcjGD+g/KuX1j/kK3P1X/ANBWlyR7FPEV
+UviZUzRmiinyR7E/Wa38wZozRRRyR7B9ZrfzBmjNFFHJHsH1mt/MGaM0UUckewfWa38wZozRRRyR
+7B9ZrfzBmjNFFHJHsH1mt/MFFFFNJLYynOU3eTuFFFFMgKKKKACiiigAooooAKKKKACiiigAoooo
+AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA
+VmSRZI2KSIcqw7V1GmalHfRgEhJ1HzJ/Ue1cvSY5B6EdCOCKCk7HaSyJDG0kjBUUZJPauPuJ/tNz
+LP2kbIHt0H6CmuzyY8ySR8dNzk4/OkosDdwooooJCiiigAooooAKKKKACiiigAooooAKKKKACiii
+gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA
+CiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK
+KKKAP//Z
+			</helperscreenshot>
+		</mouseitem>
+		<explicitdelayitem
+		duration="5000ms"
+		enabled="True"
+		optional="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+		</explicitdelayitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		CreateAndContinueButton.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

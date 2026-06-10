@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="0d5ebfbb-8a7e-4d2e-ace2-59e376a94c47"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="UpdateButton"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<WaitForRecordItem
+		enabled="True"
+		optional="False"
+		searchpropertyid="e96d6e64-10a8-476b-bee4-f3da34b9c32b"
+		waitaction="Exists"
+		waittimeout="5000ms">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="03ae698d-e6f9-4d1f-a7e9-0a897ad1ff6f"
+			sourcename="ItemRecorderEditor">
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//tag[#'oj_sse2_h_headerToolbar']//tag[@tagname='oj-button']/button/div
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+		</WaitForRecordItem>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="4d40f49a-8cea-4ce9-b9a0-c8df81264edd"
+		sx="1800"
+		sy="343"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="03ae698d-e6f9-4d1f-a7e9-0a897ad1ff6f"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, divtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="0"
+				prefcap="divtag"
+				rect="1744,298,117,52"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						oj-button-label
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						oj-button-label
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						div
+					</attribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//tag[#'oj_sse2_h_headerToolbar']//tag[@tagname='oj-button']/button/div
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="f70ea113-9ddb-4514-bc06-cc857916a46b">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCACqAWADASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDHooop
+DCiiigAooooAKKKKACiiigAooooA3ZJ9Lu7O2juLl0aJAMIp64Gex9Kh+z6F/wA/s/5H/wCJrIop
+sRr/AGfQv+f2f8j/APE1PDPpVna3KW907tKhGHU9cHHYetYNFAwooopAFFFFAElvIkU6PJGJEByV
+PetnzNCMv2n5t2M+TsOM/TGP1xWFRTESXMiS3DvHGI0J4UdqjoopDCiiigAooooAKKKKACiiigAr
+ttP/AOQfbf8AXJf5CuJrT0/W5bOEQtGJUH3ecEfjTEdXRWB/wk3/AE5/+RP/AK1H/CTf9Of/AJE/
++tQBv0Vgf8JN/wBOf/kT/wCtSHxMcHbaAH3kz/SgCDxP/wAhBP8ArkP5msipbm4kup2mlOWb8hUV
+IYVu6T/yA5/+uv8A8TWFW7pP/IDn/wCuv/xNMQ62/wCPmL/fH862x95vr/SsS2/4+Yv98fzrbH3m
++v8ASgDhaKk8r3/Sjyvf9KLC5kR0VJ5Xv+lHle/6UWDmRHRUnle/6UeV7/pRYOZEdFSeV7/pR5Xv
++lFg5kR0VJ5Xv+lHle/6UWDmRHRUnle/6UeV7/pRYOZEdFSeV7/pR5Xv+lFg5kR0VJ5Xv+lHle/6
+UWDmRHRUnle/6UeV7/pRYOZEdFSeV7/pR5Xv+lFg5kR0VJ5Xv+lHle/6UWDmRHRUnle/6UeV7/pR
+YOZEdFSeV7/pR5Xv+lFg5kR0VJ5Xv+lHle/6UWDmRHRUnle/6UeV7/pRYOZEdFSeV7/pR5Xv+lFg
+5kR0VJ5Xv+lHle/6UWDmRHRUnle/6UeV7/pRYOZEdFSeV7/pR5Xv+lFg5kR0VJ5Xv+lHle/6UWDm
+RHW7pP8AyA5/+uv/AMTWN5Xv+lbelrt0ScZz+9/+JosF0wtv+PmL/fH862x95vr/AErEtv8Aj5i/
+3x/Otsfeb6/0oGcbRRRVGQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFbGnf8gWf/rp/8TWPWxp3/IFn/wCu
+n/xNDKjuJbf8fMX++P51tj7zfX+lYlt/x8xf74/nW2PvN9f6VJZxtFP8xf8Ankn5n/GjzF/55J+Z
+/wAaoyGUU/zF/wCeSfmf8aPMX/nkn5n/ABoAZRT/ADF/55J+Z/xo8xf+eSfmf8aAGUU/zF/55J+Z
+/wAaPMX/AJ5J+Z/xoAZRT/MX/nkn5n/GjzF/55J+Z/xoAZRT/MX/AJ5J+Z/xo8xf+eSfmf8AGgBl
+FP8AMX/nkn5n/GjzF/55J+Z/xoAZRT/MX/nkn5n/ABo8xf8Ankn5n/GgBlFP8xf+eSfmf8aPMX/n
+kn5n/GgBlFSfLIDhdrAZ4PBqOgAoooFKTsrmlKHtJqPcKK6FdBtto3SSlu+CAP5Uv9g2v/PSb8x/
+hU80uxr7Kl/P+H/BOdorov7Btf8AnpN+Y/wo/sG1/wCek35j/Cjml2D2VL+f8P8AgnO0V0X9g2v/
+AD0m/Mf4Uf2Da/8APSb8x/hRzS7B7Kl/P+H/AATnaK6L+wbX/npN+Y/wo/sG1/56TfmP8KOaXYPZ
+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
+8fMX++P51tj7zfX+lSWf/9k=
+			</helperscreenshot>
+		</mouseitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		UpdateButton.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

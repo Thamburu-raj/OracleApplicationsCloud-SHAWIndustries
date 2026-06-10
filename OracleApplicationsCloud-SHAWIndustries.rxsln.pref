@@ -1,0 +1,15 @@
+﻿<Properties>
+  <Array name="active" />
+  <ActiveConfiguration value="Debug" />
+  <ActivePlatform value="x86" />
+  <Array name="bookmarks" />
+  <Array name="files" />
+  <SerializedValue name="ModuleBrowserState">
+    <ArrayOfString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+      <string>{107D4466-33D1-4F65-BA66-2D4AB51F8A6D}</string>
+      <string>60513a05-eab7-41e7-8c10-e51c735edc2e</string>
+    </ArrayOfString>
+  </SerializedValue>
+  <ProjectBrowserState value="[Solution OracleApplicationsCloud-SHAWIndustries[OracleApplicationsCloud-SHAWIndustries[]]]&#xD;&#xA;Solution OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Supplier.rxrec&#xD;&#xA;Solution OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\ItemSelection.rxrec" />
+  <StartupProject value="{107D4466-33D1-4F65-BA66-2D4AB51F8A6D}" />
+</Properties>

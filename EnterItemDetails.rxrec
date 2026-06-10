@@ -1,0 +1,400 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="adc99fcb-893f-4a46-9f2d-832414f16a68"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="EnterItemDetails"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="bad1d356-a750-4744-b4ea-b852c72a093d"
+		sx="260"
+		sy="676"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="3faf8029-4ada-4bb7-a1f5-20e91d2ff4f4"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, inputtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="1"
+				prefcap="inputtag"
+				rect="79,634,336,78"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						oj-searchselect-input oj-text-field-input
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="id"
+					type="System.String">
+						itemId|input
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						oj-searchselect-input oj-text-field-input
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						input
+					</attribute>
+					<attribute
+					name="autocomplete"
+					type="System.String">
+						off
+					</attribute>
+					<attribute
+					name="autofocus"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="checked"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="disabled"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="height"
+					type="System.String">
+						0
+					</attribute>
+					<attribute
+					name="multiple"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="placeholder"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="required"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="size"
+					type="System.String">
+						20
+					</attribute>
+					<attribute
+					name="tabindex"
+					type="System.String">
+						0
+					</attribute>
+					<attribute
+					name="type"
+					type="System.String">
+						text
+					</attribute>
+					<attribute
+					name="width"
+					type="System.String">
+						0
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-autocomplete"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-controls"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-expanded"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-labelledby"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-required"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="autocapitalize"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="autocorrect"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="role"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="spellcheck"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//input[#'itemId|input']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="1410a583-6625-46ed-8484-5739aa5c96bf">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAB9AbIDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDpKKK5
+3TdOS9hZiXUhsZzx09Kltp2RtTpxlFyk7WOiorI/4R+P/n4b/vmj/hH4/wDn4b/vmi8uw+Sl/N+H
+/BNeisj/AIR+P/n4b/vmj/hH4/8An4b/AL5ovLsHJS/m/D/gmvRWR/wj8f8Az8N/3zR/wj8f/Pw3
+/fNF5dg5KX834f8ABNeisj/hH4/+fhv++aP+Efj/AOfhv++aLy7ByUv5vw/4Jr0Vkf8ACPx/8/Df
+980f8I/H/wA/Df8AfNF5dg5KX834f8E16KyP+Efj/wCfhv8Avmj/AIR+P/n4b/vmi8uwclL+b8P+
+Ca9FZH/CPx/8/Df980f8I/H/AM/Df980Xl2Dkpfzfh/wTXorI/4R+P8A5+G/75o/4R+P/n4b/vmi
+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
+			</helperscreenshot>
+		</mouseitem>
+		<keysequenceitem
+		KeySequence="1"
+		duration="20ms"
+		enabled="True"
+		optional="False"
+		presstime="20ms"
+		repoItemActivation="EnsureVisible"
+		searchpropertyid="acf6d5ea-a127-4fec-8f39-3b106ad6aed2">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="8b08387a-27a8-4386-a252-f130150b8e5e"
+			sourcename="Recorder">
+				<element
+				capabilities="webdocument"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="16"
+				prefcap="webdocument"
+				rect="6,120,1908,882"
+				role="container"
+				snapElem=""
+				uidroot="True"
+				valid="True"
+				visible="True">
+					<attribute
+					name="caption"
+					type="System.String">
+						Oracle Fusion Cloud Applications
+					</attribute>
+					<attribute
+					name="browsername"
+					type="System.String">
+						Microsoft Edge
+					</attribute>
+					<attribute
+					name="browserversion"
+					type="System.String">
+						148.0.0.0
+					</attribute>
+					<attribute
+					name="domain"
+					type="System.String">
+						shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com
+					</attribute>
+					<attribute
+					name="fullscreen"
+					type="System.Boolean">
+						False
+					</attribute>
+					<attribute
+					name="page"
+					type="System.String">
+						FuseWelcome
+					</attribute>
+					<attribute
+					name="pageurl"
+					type="System.String">
+						https://shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome?_afrLoop=3770343659695647&amp;fnd=%3B%3B%3B%3Bfalse%3B256%3B%3B%3B&amp;_adf.ctrl-state=17b3i2db25_133
+					</attribute>
+					<attribute
+					name="path"
+					type="System.String">
+						/fscmUI/faces/FuseWelcome
+					</attribute>
+					<attribute
+					name="processid"
+					type="System.String">
+						12712
+					</attribute>
+					<attribute
+					name="state"
+					type="System.String">
+						complete
+					</attribute>
+					<dynamicaction
+					description="Enables the Chrome accessible renderer mode."
+					displayName="EnableAccessibleRenderer">
+					</dynamicaction>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+		</keysequenceitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		EnterItemDetails.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

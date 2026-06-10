@@ -1,0 +1,524 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectGuid>{107D4466-33D1-4F65-BA66-2D4AB51F8A6D}</ProjectGuid>
+    <TargetFrameworkProfile />
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>OracleApplicationsCloud_SHAWIndustries</RootNamespace>
+    <AssemblyName>OracleApplicationsCloud-SHAWIndustries</AssemblyName>
+    <NoWarn>1591</NoWarn>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <RANOREX_BIN_PATH Condition=" '$(RANOREX_BIN_PATH)' == '' ">$([MSBuild]::GetRegistryValueFromView('HKEY_LOCAL_MACHINE\SOFTWARE\Ranorex\Studio', 'InstallDir', null, RegistryView.Registry64, RegistryView.Registry32))\Bin</RANOREX_BIN_PATH>
+    <RanorexTargetsPath>$(RANOREX_BIN_PATH)\Ranorex.MSBuild.Targets</RanorexTargetsPath>
+    <projectdefaultrepository>f9be66c4-60b2-4365-ad42-dc28771be3a9</projectdefaultrepository>
+    <StartAction>Project</StartAction>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <Optimize>False</Optimize>
+    <CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>$(OutputPath)\$(AssemblyName).xml</DocumentationFile>
+    <DebugSymbols>False</DebugSymbols>
+    <DebugType>None</DebugType>
+    <Optimize>True</Optimize>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ranorex.Bootstrapper">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Core.Resolver">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Cef">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.ChromeWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Delphi">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.FirefoxWeb">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Flex">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Java">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Mobile">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Msaa">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Office">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Qt">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.RawText">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Sap">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Uia">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WebDriver">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Win32">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WinForms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.WinForms.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Wpf">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ranorex.Plugin.Wpf.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.cs">
+      <id>8e35f86d-4e4a-449e-8dbb-6e7b73604bc2</id>
+    </Compile>
+    <Compile Include="cartItemselection.cs">
+      <BoundTo>15e7c2db-22a2-49e9-9232-78d6bf9606f3</BoundTo>
+      <DependentUpon>CartItemSelection.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>e92007f9-a78c-427a-a599-1b85039100c2</id>
+    </Compile>
+    <Compile Include="cartItemselection.UserCode.cs">
+      <BoundTo>15e7c2db-22a2-49e9-9232-78d6bf9606f3</BoundTo>
+      <DependentUpon>CartItemSelection.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>908a6809-9132-4e6a-b921-a181660652a1</id>
+    </Compile>
+    <Compile Include="CloseBrowser.cs">
+      <BoundTo>997bd25c-16c7-4814-a4bd-995f3833e7f4</BoundTo>
+      <DependentUpon>CloseBrowser.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>c21c6d94-9522-4793-a7a8-18d8309da5b2</id>
+    </Compile>
+    <Compile Include="CloseBrowser.UserCode.cs">
+      <BoundTo>997bd25c-16c7-4814-a4bd-995f3833e7f4</BoundTo>
+      <DependentUpon>CloseBrowser.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>291f9cf7-917c-4c09-a5dc-cf4dd3f7cc5c</id>
+    </Compile>
+    <Compile Include="SelectEnterRequisitionLineOption.cs">
+      <BoundTo>84c9dd9d-b4dc-4ab1-945b-69d46d3f56b3</BoundTo>
+      <DependentUpon>SelectEnterRequisitionLineOption.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>59a802a1-8af5-4d4a-9ede-9c32a25f4c9d</id>
+    </Compile>
+    <Compile Include="SelectEnterRequisitionLineOption.UserCode.cs">
+      <BoundTo>84c9dd9d-b4dc-4ab1-945b-69d46d3f56b3</BoundTo>
+      <DependentUpon>SelectEnterRequisitionLineOption.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>0bbffa40-4dad-4fd7-babd-659521aad271</id>
+    </Compile>
+    <Compile Include="HomeNavbar.cs">
+      <BoundTo>c8592b55-9f2f-4b5b-b0eb-c4fed617a0a1</BoundTo>
+      <DependentUpon>HomeNavbar.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>d7ee03ed-f914-44f5-9b43-3471534ad0af</id>
+    </Compile>
+    <Compile Include="HomeNavbar.UserCode.cs">
+      <BoundTo>c8592b55-9f2f-4b5b-b0eb-c4fed617a0a1</BoundTo>
+      <DependentUpon>HomeNavbar.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>ffd4c2d1-b17a-423e-b78b-fe8f885d8d15</id>
+    </Compile>
+    <Compile Include="EnterItemDetails.cs">
+      <BoundTo>91b2997e-b87c-43f9-9134-14150166927a</BoundTo>
+      <DependentUpon>EnterItemDetails.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>870e11d8-2294-4785-9024-8971f7b56e44</id>
+    </Compile>
+    <Compile Include="EnterItemDetails.UserCode.cs">
+      <BoundTo>91b2997e-b87c-43f9-9134-14150166927a</BoundTo>
+      <DependentUpon>EnterItemDetails.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>e425c7ec-5e62-4d0e-80df-1d247cd6449e</id>
+    </Compile>
+    <Compile Include="ItemSelection.cs">
+      <BoundTo>ab218420-3c0e-4830-9450-2f9bc6898e09</BoundTo>
+      <DependentUpon>ItemSelection.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>6525b93f-2423-4026-80a8-f3154a1a1d29</id>
+    </Compile>
+    <Compile Include="ItemSelection.UserCode.cs">
+      <BoundTo>ab218420-3c0e-4830-9450-2f9bc6898e09</BoundTo>
+      <DependentUpon>ItemSelection.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>3463ea8f-3826-450a-b25f-9dad74032014</id>
+    </Compile>
+    <Compile Include="Login.cs">
+      <BoundTo>cf304d89-9de2-4bee-b6be-9d0c73caa295</BoundTo>
+      <DependentUpon>Login.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>092785b1-7c83-4143-b89d-9cce63af0705</id>
+    </Compile>
+    <Compile Include="Login.UserCode.cs">
+      <BoundTo>cf304d89-9de2-4bee-b6be-9d0c73caa295</BoundTo>
+      <DependentUpon>Login.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>ae8a8116-1028-41eb-bc7e-90d4e838b365</id>
+    </Compile>
+    <Compile Include="MoreActions.cs">
+      <BoundTo>00485f24-3b35-45c2-b615-8c48a18d557e</BoundTo>
+      <DependentUpon>MoreActions.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>7192092e-1a64-4fc0-8788-5886f447fb68</id>
+    </Compile>
+    <Compile Include="MoreActions.UserCode.cs">
+      <BoundTo>00485f24-3b35-45c2-b615-8c48a18d557e</BoundTo>
+      <DependentUpon>MoreActions.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>f7cd5eee-9321-4c23-bb29-28ebb659f6fd</id>
+    </Compile>
+    <Compile Include="NotesSection.cs">
+      <BoundTo>335d27c3-ea32-49ba-a99a-d93cba4968a3</BoundTo>
+      <DependentUpon>NotesSection.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>3516f1f1-0af8-4922-9402-43ea07d9dc6d</id>
+    </Compile>
+    <Compile Include="NotesSection.UserCode.cs">
+      <BoundTo>335d27c3-ea32-49ba-a99a-d93cba4968a3</BoundTo>
+      <DependentUpon>NotesSection.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>40761d0f-1758-496e-b05b-10b3e26fa467</id>
+    </Compile>
+    <Compile Include="OpenBrowser.cs">
+      <BoundTo>103f456b-bdc5-4d51-b329-266149283674</BoundTo>
+      <DependentUpon>OpenBrowser.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>39c2a569-ab91-4614-9b64-0f8690534642</id>
+    </Compile>
+    <Compile Include="OpenBrowser.UserCode.cs">
+      <BoundTo>103f456b-bdc5-4d51-b329-266149283674</BoundTo>
+      <DependentUpon>OpenBrowser.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b251cefd-573d-4b50-aa85-fff4c527839a</id>
+    </Compile>
+    <Compile Include="OracleApplicationsCloud_SHAWIndustriesRepository.cs">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <DependentUpon>OracleApplicationsCloud_SHAWIndustriesRepository.rxrep</DependentUpon>
+      <RepositoryCode>true</RepositoryCode>
+      <id>6b57d599-fbff-43e2-8c44-6d57e99355f8</id>
+    </Compile>
+    <Compile Include="Price.cs">
+      <BoundTo>a42b0ad0-607b-4414-922f-5ead5315d6e6</BoundTo>
+      <DependentUpon>Price.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>a663ffdc-91d2-4b63-9488-32936e25d4a5</id>
+    </Compile>
+    <Compile Include="Price.UserCode.cs">
+      <BoundTo>a42b0ad0-607b-4414-922f-5ead5315d6e6</BoundTo>
+      <DependentUpon>Price.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>b33f0743-ab4c-43d8-a9e1-c55c0ee95d83</id>
+    </Compile>
+    <Compile Include="EnterPriceValue.cs">
+      <BoundTo>8bcb254f-2499-46a1-9fe4-984b01dd10b2</BoundTo>
+      <DependentUpon>EnterPriceValue.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>df942812-9eda-4333-a1e5-f293ccc080c0</id>
+    </Compile>
+    <Compile Include="EnterPriceValue.UserCode.cs">
+      <BoundTo>8bcb254f-2499-46a1-9fe4-984b01dd10b2</BoundTo>
+      <DependentUpon>EnterPriceValue.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>03ea6d51-a76b-42cf-b4f5-81920b82c573</id>
+    </Compile>
+    <Compile Include="ProcurementTab.cs">
+      <BoundTo>0b7c02da-6fd1-4d21-b737-1db0aacb132e</BoundTo>
+      <DependentUpon>ProcurementTab.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>eecb1e21-fe3a-4bdc-8d5f-4b27316d88de</id>
+    </Compile>
+    <Compile Include="ProcurementTab.UserCode.cs">
+      <BoundTo>0b7c02da-6fd1-4d21-b737-1db0aacb132e</BoundTo>
+      <DependentUpon>ProcurementTab.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>eec6f26b-a3ba-4101-9447-b4ddd63fea23</id>
+    </Compile>
+    <Compile Include="PurchaseRequisitionsModule.cs">
+      <BoundTo>b2f9dc3e-8ced-4101-b851-1574b0e63f46</BoundTo>
+      <DependentUpon>PurchaseRequisitionsModule.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>f6c471a1-112e-49a3-8139-8e5dd23c708d</id>
+    </Compile>
+    <Compile Include="PurchaseRequisitionsModule.UserCode.cs">
+      <BoundTo>b2f9dc3e-8ced-4101-b851-1574b0e63f46</BoundTo>
+      <DependentUpon>PurchaseRequisitionsModule.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>30958108-70e9-486e-8bdc-7dd735df76c0</id>
+    </Compile>
+    <Compile Include="Program.cs">
+      <id>f1612566-3a6b-47d9-b2cd-97934292b5bf</id>
+    </Compile>
+    <Compile Include="SubmitButton.cs">
+      <BoundTo>fed61ce6-a054-4d52-8eb7-a11633180a99</BoundTo>
+      <DependentUpon>SubmitButton.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>3e683b6a-7766-42be-8659-95ef75e20f3b</id>
+    </Compile>
+    <Compile Include="SubmitButton.UserCode.cs">
+      <BoundTo>fed61ce6-a054-4d52-8eb7-a11633180a99</BoundTo>
+      <DependentUpon>SubmitButton.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>7acd6c70-a6c8-4116-8a93-a5f081c985f0</id>
+    </Compile>
+    <Compile Include="RequisitionIdStore.cs">
+      <BoundTo>34e3f4eb-dc99-4f28-adeb-1b9f4ab3b405</BoundTo>
+      <DependentUpon>RequisitionIdStore.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>d38889b5-b8c4-46d0-bdad-d75bec492d69</id>
+    </Compile>
+    <Compile Include="RequisitionIdStore.UserCode.cs">
+      <BoundTo>34e3f4eb-dc99-4f28-adeb-1b9f4ab3b405</BoundTo>
+      <DependentUpon>RequisitionIdStore.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>94b04a57-52b5-4c8f-a659-6e8f5183318f</id>
+    </Compile>
+    <Compile Include="CreateAndContinueButton.cs">
+      <BoundTo>c93ce92a-9057-48af-968a-6f4a6ea3dec2</BoundTo>
+      <DependentUpon>CreateAndContinueButton.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>05c1bae2-08e0-4638-8537-450f93a48ea3</id>
+    </Compile>
+    <Compile Include="CreateAndContinueButton.UserCode.cs">
+      <BoundTo>c93ce92a-9057-48af-968a-6f4a6ea3dec2</BoundTo>
+      <DependentUpon>CreateAndContinueButton.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>a80f7d38-c4af-4f94-8efc-06e8b411b00e</id>
+    </Compile>
+    <Compile Include="RightArrowbarClick.cs">
+      <BoundTo>1f547777-b1c0-4c31-b04c-7f2020d52d52</BoundTo>
+      <DependentUpon>RightArrowbarClick.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>f418eabf-083e-4282-bd8d-2c59649510fb</id>
+    </Compile>
+    <Compile Include="RightArrowbarClick.UserCode.cs">
+      <BoundTo>1f547777-b1c0-4c31-b04c-7f2020d52d52</BoundTo>
+      <DependentUpon>RightArrowbarClick.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>7c3fb04f-4db9-4891-a989-4e129c5708c7</id>
+    </Compile>
+    <Compile Include="Supplier.cs">
+      <BoundTo>eb6b01d1-779f-419b-8596-e1fad898e24a</BoundTo>
+      <DependentUpon>Supplier.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>47d184a4-f79a-4357-b06a-6220b5a69304</id>
+    </Compile>
+    <Compile Include="Supplier.UserCode.cs">
+      <BoundTo>eb6b01d1-779f-419b-8596-e1fad898e24a</BoundTo>
+      <DependentUpon>Supplier.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>ff942fa7-bd42-4760-87e9-6e3ebe581d34</id>
+    </Compile>
+    <Compile Include="SupplierItemSelection.cs">
+      <BoundTo>82541fc7-6020-4c9c-a0a4-f465488065f4</BoundTo>
+      <DependentUpon>SupplierItemSelection.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>ee118d0a-ed34-4b62-a445-34c722b54d6a</id>
+    </Compile>
+    <Compile Include="SupplierItemSelection.UserCode.cs">
+      <BoundTo>82541fc7-6020-4c9c-a0a4-f465488065f4</BoundTo>
+      <DependentUpon>SupplierItemSelection.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>78f30670-fc78-444c-89bd-754f97078cfd</id>
+    </Compile>
+    <Compile Include="UpdateButton.cs">
+      <BoundTo>c00128d0-f941-472a-855d-df1da3217a76</BoundTo>
+      <DependentUpon>UpdateButton.rxrec</DependentUpon>
+      <RecorderCode>true</RecorderCode>
+      <id>63b1df36-1a28-44b9-8d44-aa4d0d2aac5e</id>
+    </Compile>
+    <Compile Include="UpdateButton.UserCode.cs">
+      <BoundTo>c00128d0-f941-472a-855d-df1da3217a76</BoundTo>
+      <DependentUpon>UpdateButton.rxrec</DependentUpon>
+      <UserCode>true</UserCode>
+      <id>16c18325-a480-4ad2-bc43-ca3670981656</id>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <id>eac168a3-0cae-468d-9cde-2446b3a9fabd</id>
+    </None>
+    <None Include="CartItemSelection.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>15e7c2db-22a2-49e9-9232-78d6bf9606f3</id>
+      <recordtableid>63c466ea-99c2-449c-92e5-2a2e1c0e95ed</recordtableid>
+    </None>
+    <None Include="CloseBrowser.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>997bd25c-16c7-4814-a4bd-995f3833e7f4</id>
+      <recordtableid>eeeafa43-0be3-4cb8-9497-d0f1fb19d480</recordtableid>
+    </None>
+    <None Include="SelectEnterRequisitionLineOption.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>84c9dd9d-b4dc-4ab1-945b-69d46d3f56b3</id>
+      <recordtableid>bbfb37f7-993a-4a8b-9d85-83fadef5fad4</recordtableid>
+    </None>
+    <None Include="HomeNavbar.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>c8592b55-9f2f-4b5b-b0eb-c4fed617a0a1</id>
+      <recordtableid>14e78773-f6ad-47d9-9e15-67a546d507d0</recordtableid>
+    </None>
+    <None Include="EnterItemDetails.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>91b2997e-b87c-43f9-9134-14150166927a</id>
+      <recordtableid>adc99fcb-893f-4a46-9f2d-832414f16a68</recordtableid>
+    </None>
+    <None Include="ItemSelection.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>ab218420-3c0e-4830-9450-2f9bc6898e09</id>
+      <recordtableid>39fcbbe4-380c-4b3e-8ac9-b1b48925227b</recordtableid>
+    </None>
+    <None Include="Login.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>cf304d89-9de2-4bee-b6be-9d0c73caa295</id>
+      <recordtableid>34febd2e-14f7-496d-bc02-385b4d354242</recordtableid>
+    </None>
+    <None Include="MoreActions.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>00485f24-3b35-45c2-b615-8c48a18d557e</id>
+      <recordtableid>2d069a37-226e-49ab-b9f5-43462080487c</recordtableid>
+    </None>
+    <None Include="NotesSection.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>335d27c3-ea32-49ba-a99a-d93cba4968a3</id>
+      <recordtableid>d9f266e9-dab3-4b0b-bad9-cf48a3708631</recordtableid>
+    </None>
+    <None Include="OpenBrowser.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>103f456b-bdc5-4d51-b329-266149283674</id>
+      <recordtableid>ea6fa2d0-0ee3-4e52-8d82-22ff3fa51237</recordtableid>
+    </None>
+    <None Include="OracleApplicationsCloud_SHAWIndustriesRepository.rximg">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <DependentUpon>OracleApplicationsCloud_SHAWIndustriesRepository.rxrep</DependentUpon>
+      <imageblob>true</imageblob>
+      <id>5be96d04-34d1-43a8-afb5-ff9082a05f44</id>
+    </None>
+    <None Include="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+      <id>f9be66c4-60b2-4365-ad42-dc28771be3a9</id>
+      <repoid>03858f67-7d04-48a3-8f9e-15cabfa217f8</repoid>
+      <reporootid>210a7791-1004-488a-90e4-94830b29b804</reporootid>
+    </None>
+    <None Include="Price.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>a42b0ad0-607b-4414-922f-5ead5315d6e6</id>
+      <recordtableid>db07b4e5-503f-46d7-a91f-b881b6d7efa9</recordtableid>
+    </None>
+    <None Include="EnterPriceValue.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>8bcb254f-2499-46a1-9fe4-984b01dd10b2</id>
+      <recordtableid>b327fb83-50a5-4ccb-b4e8-a9e85faa2f8f</recordtableid>
+    </None>
+    <None Include="ProcurementTab.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>0b7c02da-6fd1-4d21-b737-1db0aacb132e</id>
+      <recordtableid>fe1b0b42-ea52-4148-adf8-3c41799263b7</recordtableid>
+    </None>
+    <None Include="PurchaseRequisitionsModule.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>b2f9dc3e-8ced-4101-b851-1574b0e63f46</id>
+      <recordtableid>bae8b144-96e1-4aa3-8af2-25c132d0466f</recordtableid>
+    </None>
+    <None Include="SubmitButton.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>fed61ce6-a054-4d52-8eb7-a11633180a99</id>
+      <recordtableid>c371067d-1ce6-4c9f-bc91-3ec01806179c</recordtableid>
+    </None>
+    <None Include="RequisitionIdStore.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>34e3f4eb-dc99-4f28-adeb-1b9f4ab3b405</id>
+      <recordtableid>3a638b78-1e88-4561-a570-a37b18cae637</recordtableid>
+    </None>
+    <None Include="CreateAndContinueButton.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>c93ce92a-9057-48af-968a-6f4a6ea3dec2</id>
+      <recordtableid>b5ea5d62-3e0f-4fb2-8c8d-fd79ac3d824d</recordtableid>
+    </None>
+    <None Include="RightArrowbarClick.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>1f547777-b1c0-4c31-b04c-7f2020d52d52</id>
+      <recordtableid>7904a004-be08-4255-a1c3-feb9f2412599</recordtableid>
+    </None>
+    <None Include="Supplier.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>eb6b01d1-779f-419b-8596-e1fad898e24a</id>
+      <recordtableid>8170174c-24cc-45de-a9e7-26aee1974162</recordtableid>
+    </None>
+    <None Include="SupplierItemSelection.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>82541fc7-6020-4c9c-a0a4-f465488065f4</id>
+      <recordtableid>66075eda-7a2d-4e44-ad8b-592707a56b38</recordtableid>
+    </None>
+    <None Include="UpdateButton.rxrec">
+      <BoundTo>f9be66c4-60b2-4365-ad42-dc28771be3a9</BoundTo>
+      <id>c00128d0-f941-472a-855d-df1da3217a76</id>
+      <recordtableid>0d5ebfbb-8a7e-4d2e-ace2-59e376a94c47</recordtableid>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="OracleApplicationsCloud_SHAWIndustries.rxtmg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>411c3c7d-8c2f-4343-b292-dbd9fc901098</id>
+    </Content>
+    <Content Include="OracleApplicationsCloud_SHAWIndustries.rxtst">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <id>6e6b80ad-db6a-473c-9078-b6082042e6ac</id>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(RanorexTargetsPath)" Condition="Exists('$(RanorexTargetsPath)')" />
+</Project>

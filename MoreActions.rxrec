@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="2d069a37-226e-49ab-b9f5-43462080487c"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="MoreActions"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="be383bf9-79e1-4624-bce9-c7738ad3a55a"
+		sx="1638"
+		sy="335"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="32697ee5-cacd-4841-adae-5e216316f42e"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, spantag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="0"
+				prefcap="spantag"
+				rect="1593,292,52,52"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						ButtonLabelLayoutStyles_container__1g78mbna
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						ButtonLabelLayoutStyles_container__1g78mbna
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						span
+					</attribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//tag[#'pageTemplate_h_overflow-menu-button']/button/span
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="470a96db-70c1-4921-bff4-4366b16e18c3">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCABoATgDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDO2r6D
+8qNq+g/KloqjITavoPyo2r6D8qWigBNq+g/KjavoPypaKAE2r6D8qNq+g/KlooATavoPyo2r6D8q
+WigBNq+g/KjavoPypaKAE2r6D8qNq+g/KlooATavoPyo2r6D8qWigBNq+g/KjavoPypaKAE2r6D8
+qNq+g/KlooATavoPyo2r6D8qWigBNq+g/KjavoPypaKAE2r6D8qNq+g/KlooATavoPyo2r6D8qWi
+gBNq+g/KjavoPypaKAE2r6D8qNq+g/KlooATavoPyo2r6D8qWigBNq+g/KjavoPypaKAE2r6D8qN
+q+g/KlooATavoPyopaKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooZUVdpBRTgBilwK
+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
+			</helperscreenshot>
+		</mouseitem>
+		<explicitdelayitem
+		duration="7000ms"
+		enabled="True"
+		optional="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+		</explicitdelayitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		MoreActions.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

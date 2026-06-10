@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="11.93s"
+		durationms="11932"
+		type="root"
+		rid="15b377bf656b70"
+		totalerrorcount="0"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 19:14:18"
+		timestampiso="2026-06-02T13:44:18"
+		endtime="02-06-2026 19:14:30"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="RequisitionsLineModuleSteps">
+		<detail>
+			RequisitionsLineModuleSteps
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.805"
+			timeRelativeToTestModuleStartTime="00:09.805"
+			timeWallClock="19:14:28"
+			time="00:09.805"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>RequisitionId
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.925"
+			timeRelativeToTestModuleStartTime="00:11.925"
+			timeWallClock="19:14:30"
+			time="00:11.925"
+			level="Info"
+			category="User">
+			<message>
+				Requisition Id Text: Requisition REQ-WAT0000000606, Line 19
+			</message>
+			<metainfo
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\RequisitionsLineModuleSteps.UserCode.cs"
+				codeline="43"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.926"
+			timeRelativeToTestModuleStartTime="00:11.926"
+			timeWallClock="19:14:30"
+			time="00:11.926"
+			level="Info"
+			category="User">
+			<message>
+				Expected Requisition ID: REQ-WAT0000000606
+			</message>
+			<metainfo
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\RequisitionsLineModuleSteps.UserCode.cs"
+				codeline="46"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.928"
+			timeRelativeToTestModuleStartTime="00:11.928"
+			timeWallClock="19:14:30"
+			time="00:11.928"
+			level="Info"
+			category="User">
+			<message>
+				
+			</message>
+			<metainfo
+				itemindex="23"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\RequisitionsLineModuleSteps.cs"
+				codeline="98"
+				loglvl="Info">
+			</metainfo>
+		</item>
+	</activity>
+</report>

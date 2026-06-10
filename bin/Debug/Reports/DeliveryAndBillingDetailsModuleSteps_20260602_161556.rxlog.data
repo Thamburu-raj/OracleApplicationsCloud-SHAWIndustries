@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="15.88s"
+		durationms="15884"
+		type="root"
+		rid="1ddbb400a10f7e88"
+		totalerrorcount="0"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 16:16:00"
+		timestampiso="2026-06-02T10:46:00"
+		endtime="02-06-2026 16:16:16"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="DeliveryAndBillingDetailsModuleSteps">
+		<detail>
+			DeliveryAndBillingDetailsModuleSteps
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:15.865"
+			timeRelativeToTestModuleStartTime="00:15.865"
+			timeWallClock="16:16:16"
+			time="00:15.865"
+			level="Info"
+			category="User">
+			<message>
+				RequisitionId Text  Requisition REQ-WAT0000000606, Line 11
+			</message>
+			<metainfo
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\DeliveryAndBillingDetailsModuleSteps.UserCode.cs"
+				codeline="42"
+				loglvl="Info">
+			</metainfo>
+		</item>
+	</activity>
+</report>

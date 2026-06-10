@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="8.48s"
+		durationms="8482"
+		type="root"
+		rid="155bb1f7344f19a6"
+		totalerrorcount="0"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 18:45:10"
+		timestampiso="2026-06-02T13:15:10"
+		endtime="02-06-2026 18:45:19"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="DeliveryAndBillingDetailsModuleSteps">
+		<detail>
+			DeliveryAndBillingDetailsModuleSteps
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.415"
+			timeRelativeToTestModuleStartTime="00:08.415"
+			timeWallClock="18:45:19"
+			time="00:08.415"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>RequisitionId
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.479"
+			timeRelativeToTestModuleStartTime="00:08.479"
+			timeWallClock="18:45:19"
+			time="00:08.479"
+			level="Info"
+			category="User">
+			<message>
+				
+			</message>
+			<metainfo
+				itemindex="1"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\DeliveryAndBillingDetailsModuleSteps.cs"
+				codeline="95"
+				loglvl="Info">
+			</metainfo>
+		</item>
+	</activity>
+</report>

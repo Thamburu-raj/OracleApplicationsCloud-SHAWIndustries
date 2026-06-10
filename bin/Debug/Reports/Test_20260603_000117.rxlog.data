@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="15.57s"
+		durationms="15571"
+		type="root"
+		rid="22df495a4d66d693"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="03-06-2026 00:01:21"
+		timestampiso="2026-06-02T18:31:21"
+		endtime="03-06-2026 00:01:36"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="Test">
+		<detail>
+			Test
+		</detail>
+		<errormessage>
+			Object reference not set to an instance of an object.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:15.443"
+			timeRelativeToTestModuleStartTime="00:15.443"
+			timeWallClock="00:01:36"
+			time="00:15.443"
+			level="Warn"
+			category="Data"
+			errimg="images_Test_202_95c0efcf\Test_202_95c0efcf_22e3b445_trace.jpg"
+			errthumb="images_Test_202_95c0efcf\Test_202_95c0efcf_22e3b445_trace_thumb.jpg">
+			<message>
+				The following module variables are not bound to a data column:<br/>RequisitionId
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:15.495"
+			timeRelativeToTestModuleStartTime="00:15.495"
+			timeWallClock="00:01:36"
+			time="00:15.495"
+			level="Error"
+			category="Module"
+			errimg="images_Test_202_95c0efcf\Test_202_95c0efcf_22e3b445_trace.jpg"
+			errthumb="images_Test_202_95c0efcf\Test_202_95c0efcf_22e3b445_trace_thumb.jpg">
+			<message>
+				Object reference not set to an instance of an object.
+			</message>
+			<metainfo
+				stacktrace="   at OracleApplicationsCloud_SHAWIndustries.Test.RequisitionIdText(String RequisitionId) in C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Test.UserCode.cs:line 38
+   at OracleApplicationsCloud_SHAWIndustries.Test.Ranorex.Core.Testing.ITestModule.Run() in C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Test.cs:line 95
+   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Test.UserCode.cs"
+				codeline="38"
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

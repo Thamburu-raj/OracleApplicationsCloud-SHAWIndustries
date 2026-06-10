@@ -1,0 +1,299 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="db07b4e5-503f-46d7-a91f-b881b6d7efa9"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="Price"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="5046e987-a33e-4f0a-991b-50232a6d7ce4"
+		sx="1093"
+		sy="555"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="66cb8092-280d-498e-9827-c88828351c43"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, inputtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="True"
+				index="1"
+				prefcap="inputtag"
+				rect="972,513,408,78"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						&#32;TextFieldInputStyles_textFieldInputBase__lkfh4l0 TextFieldInputVariants_multiVariantStyles_styleVariant_default__1c85q7n0 TextFieldInputVariants_multiVariantStyles_insideLabel_hasInsideLabel__1c85q7n8 TextFieldInputVariants_multiVariantStyles_disabled_notDisabled__1c85q7nb TextFieldInputVariants_multiVariantStyles_compound_1__1c85q7nr TextFieldInputVariants_multiVariantStyles_compound_3__1c85q7nt TextFieldInputVariants_multiVariantStyles_compound_4__1c85q7nu TextFieldInputVariants_multiVariantStyles_compound_14__1c85q7n13 text_textAlign_start__1h8gevb0
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="id"
+					type="System.String">
+						_fa26osfi42v-input
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						text_textAlign_start__1h8gevb0 TextFieldInputStyles_textFieldInputBase__lkfh4l0 TextFieldInputVariants_multiVariantStyles_compound_1__1c85q7nr TextFieldInputVariants_multiVariantStyles_compound_14__1c85q7n13 TextFieldInputVariants_multiVariantStyles_compound_3__1c85q7nt TextFieldInputVariants_multiVariantStyles_compound_4__1c85q7nu TextFieldInputVariants_multiVariantStyles_disabled_notDisabled__1c85q7nb TextFieldInputVariants_multiVariantStyles_insideLabel_hasInsideLabel__1c85q7n8 TextFieldInputVariants_multiVariantStyles_styleVariant_default__1c85q7n0
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						input
+					</attribute>
+					<attribute
+					name="autocomplete"
+					type="System.String">
+						on
+					</attribute>
+					<attribute
+					name="autofocus"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="checked"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="disabled"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="height"
+					type="System.String">
+						0
+					</attribute>
+					<attribute
+					name="multiple"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="required"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="size"
+					type="System.String">
+						20
+					</attribute>
+					<attribute
+					name="type"
+					type="System.String">
+						text
+					</attribute>
+					<attribute
+					name="width"
+					type="System.String">
+						0
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-describedby"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-invalid"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-labelledby"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-required"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//tag[#'price']//input[@type='text']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="e8c78622-8c2f-44c0-b3b8-1c3a896e3822">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCACPAfQDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDpKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiqd5qUNnKI5FkJK7vlA/x9qTaW5UYSm7RRcorM/t21/55zfkP
+8aP7dtf+ec35D/Gp549zX6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo549w+r1f5TTorM/t
+21/55zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo549w+r1f
+5TTorM/t21/55zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo
+549w+r1f5TTorM/t21/55zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8A
+nnN+Q/xo549w+r1f5TTorM/t21/55zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8
+aP7dtf8AnnN+Q/xo549w+r1f5TTorM/t21/55zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/
+AJ5zfkP8aP7dtf8AnnN+Q/xo549w+r1f5TTorM/t21/55zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNO
+isz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo549w+r1f5TTorM/t21/55zfkP8aP7dtf+ec35D/Gjnj3
+D6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo549w+r1f5TTorM/t21/55zfkP8aP7dtf+ec3
+5D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo549w+r1f5TTorM/t21/55zfkP8aP
+7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo549w+r1f5TTorM/t21/5
+5zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo549w+r1f5TTo
+rM/t21/55zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8aP7dtf8AnnN+Q/xo549w
++r1f5TTorM/t21/55zfkP8aP7dtf+ec35D/Gjnj3D6vV/lNOisz+3bX/AJ5zfkP8avW063MCzICF
+bOA3XrimpJ7EzpTgryRLRRRVGQUUUUAFFFFAEbW8eD5ahG7FRinRNviR/wC8AakqG2/49ov9wfyo
+AkooooAKyrtS+u26hiuY+o64+atWsyf/AJGG2/65n+TVEjehu/Rl77Hbd7eM+5UE0fY7X/n2h/74
+FT0VVkY8z7kH2O1/59of++BR9jtf+faH/vgVPRRZBzMg+x2v/PtD/wB8Cj7Ha/8APtD/AN8Cp6KL
+IOZkH2O1/wCfaH/vgUfY7X/n2h/74FT0UWQczIPsdr/z7Q/98Cj7Ha/8+0P/AHwKnoosg5mQfY7X
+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
+CiiigAooooAKKKKACiiigAooooA//9k=
+			</helperscreenshot>
+		</mouseitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		Price.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

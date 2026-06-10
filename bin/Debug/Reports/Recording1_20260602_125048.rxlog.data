@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="17.55s"
+		durationms="17551"
+		type="root"
+		rid="36556e1ddc34db3c"
+		totalerrorcount="0"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 12:50:52"
+		timestampiso="2026-06-02T07:20:52"
+		endtime="02-06-2026 12:51:09"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="Recording1">
+		<detail>
+			Recording1
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:09.842"
+			timeRelativeToTestModuleStartTime="00:09.842"
+			timeWallClock="12:51:01"
+			time="00:09.842"
+			level="Info"
+			category="Mouse">
+			<message>
+				Mouse Left Click item 'ApplicationUnderTest.SomePathTag' at Center.
+			</message>
+			<metainfo
+				type="repoitem"
+				path="/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//div[#'pgl2']//a[@title='Home']/svg/g[4]/path"
+				itempath=".//div[#'pgl2']//a[@title='Home']/svg/g[4]/path"
+				fullname="OracleApplicationsCloud_SHAWIndustriesRepository.ApplicationUnderTest.SomePathTag"
+				id="e890f91174bb4e4fb377a427a4980c42"
+				timeout="60000"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Recording1.cs"
+				codeline="82"
+				itemindex="0"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:12.546"
+			timeRelativeToTestModuleStartTime="00:12.546"
+			timeWallClock="12:51:04"
+			time="00:12.546"
+			level="Info"
+			category="Delay">
+			<message>
+				Waiting for 5s.
+			</message>
+			<metainfo
+				itemindex="3"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Recording1.cs"
+				codeline="86"
+				loglvl="Info">
+			</metainfo>
+		</item>
+	</activity>
+</report>

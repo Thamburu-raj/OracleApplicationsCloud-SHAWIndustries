@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="40.82s"
+		durationms="40816"
+		type="root"
+		rid="62fdf5298ab5292"
+		totalerrorcount="1"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 13:26:16"
+		timestampiso="2026-06-02T07:56:16"
+		endtime="02-06-2026 13:26:57"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="Recording1">
+		<detail>
+			Recording1
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:08.486"
+			timeRelativeToTestModuleStartTime="00:08.486"
+			timeWallClock="13:26:25"
+			time="00:08.486"
+			level="Info"
+			category="Mouse">
+			<message>
+				Mouse Left Click item 'ApplicationUnderTest.OjUxIcoOverflowH' at Center.
+			</message>
+			<metainfo
+				type="repoitem"
+				path="/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//tag[#'pageTemplate_h_overflow-menu-button']/button/span/span/span"
+				itempath=".//tag[#'pageTemplate_h_overflow-menu-button']/button/span/span/span"
+				fullname="OracleApplicationsCloud_SHAWIndustriesRepository.ApplicationUnderTest.OjUxIcoOverflowH"
+				id="dbb31e9c3c6147d09779b5c73b6ca49e"
+				timeout="60000"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Recording1.cs"
+				codeline="82"
+				itemindex="0"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:34.944"
+			timeRelativeToTestModuleStartTime="00:34.944"
+			timeWallClock="13:26:51"
+			time="00:34.944"
+			level="Info"
+			category="Delay">
+			<message>
+				Waiting for 3s.
+			</message>
+			<metainfo
+				itemindex="1"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Recording1.cs"
+				codeline="86"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:37.959"
+			timeRelativeToTestModuleStartTime="00:37.959"
+			timeWallClock="13:26:54"
+			time="00:37.959"
+			level="Info"
+			category="Mouse">
+			<message>
+				Mouse Left Click item 'ApplicationUnderTest.EnterRequisitionLine' at Center.
+			</message>
+			<metainfo
+				type="repoitem"
+				path="/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//div[#'__oj_zorder_container']//span[@innertext='Enter Requisition Line']"
+				itempath=".//div[#'__oj_zorder_container']//span[@innertext='Enter Requisition Line']"
+				fullname="OracleApplicationsCloud_SHAWIndustriesRepository.ApplicationUnderTest.EnterRequisitionLine"
+				id="34d5eaa80c8c498080eec75051ce72c3"
+				timeout="60000"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Recording1.cs"
+				codeline="89"
+				itemindex="2"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:40.813"
+			timeRelativeToTestModuleStartTime="00:40.813"
+			timeWallClock="13:26:57"
+			time="00:40.813"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

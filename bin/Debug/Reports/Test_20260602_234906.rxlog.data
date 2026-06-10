@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="22.41s"
+		durationms="22410"
+		type="root"
+		rid="13b8f3ba7fe1574"
+		totalerrorcount="1"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 23:49:09"
+		timestampiso="2026-06-02T18:19:09"
+		endtime="02-06-2026 23:49:31"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="Test">
+		<detail>
+			Test
+		</detail>
+		<errormessage>
+			Object reference not set to an instance of an object.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:20.159"
+			timeRelativeToTestModuleStartTime="00:20.159"
+			timeWallClock="23:49:29"
+			time="00:20.159"
+			level="Warn"
+			category="Data"
+			errimg="images_Test_202_d4df6b9b\Test_202_d4df6b9b_5b3bd8dd_trace.jpg"
+			errthumb="images_Test_202_d4df6b9b\Test_202_d4df6b9b_5b3bd8dd_trace_thumb.jpg">
+			<message>
+				The following module variables are not bound to a data column:<br/>RequisitionId
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:22.313"
+			timeRelativeToTestModuleStartTime="00:22.313"
+			timeWallClock="23:49:31"
+			time="00:22.313"
+			level="Info"
+			category="User"
+			errimg="images_Test_202_d4df6b9b\Test_202_d4df6b9b_273d34c4_trace.jpg"
+			errthumb="images_Test_202_d4df6b9b\Test_202_d4df6b9b_273d34c4_trace_thumb.jpg">
+			<message>
+				Requisition Id Text: Requisition REQ-WAT0000000606, Line 21
+			</message>
+			<metainfo
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Test.UserCode.cs"
+				codeline="60"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:22.319"
+			timeRelativeToTestModuleStartTime="00:22.319"
+			timeWallClock="23:49:31"
+			time="00:22.319"
+			level="Error"
+			category="Module"
+			errimg="images_Test_202_d4df6b9b\Test_202_d4df6b9b_273d34c4_trace.jpg"
+			errthumb="images_Test_202_d4df6b9b\Test_202_d4df6b9b_273d34c4_trace_thumb.jpg">
+			<message>
+				Object reference not set to an instance of an object.
+			</message>
+			<metainfo
+				stacktrace="   at OracleApplicationsCloud_SHAWIndustries.Test.Idprint(String RequisitionId) in C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Test.UserCode.cs:line 71
+   at OracleApplicationsCloud_SHAWIndustries.Test.Ranorex.Core.Testing.ITestModule.Run() in C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Test.cs:line 95
+   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\Test.UserCode.cs"
+				codeline="71"
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

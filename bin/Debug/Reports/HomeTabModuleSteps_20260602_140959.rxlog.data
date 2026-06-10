@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="10.05s"
+		durationms="10046"
+		type="root"
+		rid="2735d314daac2954"
+		totalerrorcount="1"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 14:10:02"
+		timestampiso="2026-06-02T08:40:02"
+		endtime="02-06-2026 14:10:12"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="HomeTabModuleSteps">
+		<detail>
+			HomeTabModuleSteps
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:06.634"
+			timeRelativeToTestModuleStartTime="00:06.634"
+			timeWallClock="14:10:09"
+			time="00:06.634"
+			level="Info"
+			category="Validation">
+			<message>
+				Validating AttributeEqual (InnerText='You have a new home page!') on item 'ApplicationUnderTest.Pt1CommandLink1'.
+			</message>
+			<metainfo
+				type="repoitem"
+				path="/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//a[#'pt1:commandLink1']"
+				itempath=".//a[#'pt1:commandLink1']"
+				fullname="OracleApplicationsCloud_SHAWIndustriesRepository.ApplicationUnderTest.Pt1CommandLink1"
+				id="006c3088baab485088ad5514126bd68b"
+				timeout="60000"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\HomeTabModuleSteps.cs"
+				codeline="82"
+				itemindex="0"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:10.044"
+			timeRelativeToTestModuleStartTime="00:10.044"
+			timeWallClock="14:10:12"
+			time="00:10.044"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

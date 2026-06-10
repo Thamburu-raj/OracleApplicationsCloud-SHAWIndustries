@@ -1,0 +1,838 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="d9f266e9-dab3-4b0b-bad9-cf48a3708631"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="NotesSection"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="f944fb89-0de3-4468-a0a0-ed4350a8c884"
+		sx="397"
+		sy="855"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="ef235ab1-03a2-4987-af0a-3d2dc0a828f6"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, divtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="1"
+				prefcap="divtag"
+				rect="79,837,1300,48"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						oj-text-field-counter oj-textarea-counter-container
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						oj-textarea-counter-container oj-text-field-counter
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						div
+					</attribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//div[#'check-form-busy-context']/tag/div/div[8]/tag[@tagname='oj-vb-fragment']/tag[@tagname='oj-module']/tag[@tagname='oj-hcm-section-header']/div[1]/div/div/div[2]/div[1]/tag[@tagname='oj-dyn-form']/div/div/div/div/div[3]/div[1]/div[1]/tag[@tagname='oj-text-area']/div[1]/div[2]
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="ce68bf22-9723-45e7-a8a1-bab5ac076cf1">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCADAAfQDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDpqKjj
+lEsKyoCQy5AqjZXNw95OHiIQN82XGI+P1oA0qKz/AO0ZXRpYrQvCufm3gE49quQyrPEsqfdYZFAD
+8j1paxX+x/2jdfbMYyNvX09qfZTC3hupogWt1PyKW/zigDXoqrNeeVYrc+XnIB259felS6zeG3ZN
+vyblbPWgCzRVJtQVDcFkOyEgbgfvH0oW9lWSMXFt5SyHAbfnB96ALtFURfs1y0Eduzsj4Y7uAPX/
+AOtV6gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAIrZVSBF
+RCigcKeoqlErx3tzE8Um2c/K4GVHB6mtKigDKglmtrRrVrWZpBkAquVOferthC1vaRxv94DmrFFA
+GWsjW1/cu1tPIrkbSiZHSmC2mn+1yrCYlkTCoeCT9K16KAMaZ5p9OW3S1mDIBuLLjp6etWdRVovI
+ukUkxH5gP7vetCq91ardbQ7uEHVVOA31oAoLaSTaQSozLI3m49aWFLd5IwbK5D5HLZ2qfXrWqAFA
+AGAOAKWgClYxut3dsyMAzggkdau0UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU
+UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR
+QAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFA
+BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU
+UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR
+QAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFZfn6z/z6Q/n/wDZUefr
+P/PpD+f/ANlU83kb+wf8y+9GpRWX5+s/8+kP5/8A2VHn6z/z6Q/n/wDZUc3kHsH/ADL70alFZfn6
+z/z6Q/n/APZUefrP/PpD+f8A9lRzeQewf8y+9GpRWX5+s/8APpD+f/2VHn6z/wA+kP5//ZUc3kHs
+H/MvvRqUVl+frP8Az6Q/n/8AZUefrP8Az6Q/n/8AZUc3kHsH/MvvRqUVl+frP/PpD+f/ANlR5+s/
+8+kP5/8A2VHN5B7B/wAy+9GpRWX5+s/8+kP5/wD2VHn6z/z6Q/n/APZUc3kHsH/MvvRqUVl+frP/
+AD6Q/n/9lR5+s/8APpD+f/2VHN5B7B/zL70alFZfn6z/AM+kP5//AGVHn6z/AM+kP5//AGVHN5B7
+B/zL70alFZfn6z/z6Q/n/wDZUefrP/PpD+f/ANlRzeQewf8AMvvRqUVl+frP/PpD+f8A9lR5+s/8
++kP5/wD2VHN5B7B/zL70alFZfn6z/wA+kP5//ZUefrP/AD6Q/n/9lRzeQewf8y+9GpRWX5+s/wDP
+pD+f/wBlR5+s/wDPpD+f/wBlRzeQewf8y+9GpRWX5+s/8+kP5/8A2VHn6z/z6Q/n/wDZUc3kHsH/
+ADL70alFZfn6z/z6Q/n/APZUefrP/PpD+f8A9lRzeQewf8y+9GpRWX5+s/8APpD+f/2VHn6z/wA+
+kP5//ZUc3kHsH/MvvRqUVl+frP8Az6Q/n/8AZUefrP8Az6Q/n/8AZUc3kHsH/MvvRqUVl+frP/Pp
+D+f/ANlR5+s/8+kP5/8A2VHN5B7B/wAy+9GpRWX5+s/8+kP5/wD2VHn6z/z6Q/n/APZUc3kHsH/M
+vvRqUVl+frP/AD6Q/n/9lR5+s/8APpD+f/2VHN5B7B/zL70alFZfn6z/AM+kP5//AGVHn6z/AM+k
+P5//AGVHN5B7B/zL70alFZfn6z/z6Q/n/wDZUefrP/PpD+f/ANlRzeQewf8AMvvRqUVl+frP/PpD
++f8A9lR5+s/8+kP5/wD2VHN5B7B/zL70alFZfn6z/wA+kP5//ZUefrP/AD6Q/n/9lRzeQewf8y+9
+GpRWX5+s/wDPpD+f/wBlR5+s/wDPpD+f/wBlRzeQewf8y+9GpRWX5+s/8+kP5/8A2VHn6z/z6Q/n
+/wDZUc3kHsH/ADL70alFZfn6z/z6Q/n/APZUefrP/PpD+f8A9lRzeQewf8y+9GpRWX5+s/8APpD+
+f/2VHn6z/wA+kP5//ZUc3kHsH/MvvRqUVl+frP8Az6Q/n/8AZUefrP8Az6Q/n/8AZUc3kHsH/Mvv
+RqUVl+frP/PpD+f/ANlR5+s/8+kP5/8A2VHN5B7B/wAy+9GpRWX5+s/8+kP5/wD2VHn6z/z6Q/n/
+APZUc3kHsH/MvvRqUVl+frP/AD6Q/n/9lRRzeQewf8y+9GpRRRVGAUUUUAFFFFABRRRQAUUUUAFF
+FFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUU
+UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQ
+AUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFZXkTC
+9vLu0OZllCtGxwsq7EOPY8nB/PitWqtp/wAfF7/12H/otKAJLW5ju4fMiJ64ZWGGUjqCOxqaqV3b
+SJMbyzA8/GJIycLMo7H0I7H8OlT2tzHdwiWInGcMrDDKe4I7GgCaiiigAooooAKKKKACiiigAooo
+oAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACioPtlr/z8w/9/BR9stf+
+fmH/AL+CldFckuxPRUH2y1/5+Yf+/go+2Wv/AD8w/wDfwUXQckuxPRUH2y1/5+Yf+/go+2Wv/PzD
+/wB/BRdByS7E9FQfbLX/AJ+Yf+/go+2Wv/PzD/38FF0HJLsT0VB9stf+fmH/AL+Cj7Za/wDPzD/3
+8FF0HJLsT0VB9stf+fmH/v4KPtlr/wA/MP8A38FF0HJLsT0VB9stf+fmH/v4KPtlr/z8w/8AfwUX
+QckuxPRUH2y1/wCfmH/v4KPtlr/z8w/9/BRdByS7E9FQfbLX/n5h/wC/go+2Wv8Az8w/9/BRdByS
+7E9FQfbLX/n5h/7+Cj7Za/8APzD/AN/BRdByS7E9FQfbLX/n5h/7+Cj7Za/8/MP/AH8FF0HJLsT0
+VB9stf8An5h/7+Cj7Za/8/MP/fwUXQckuxPRUH2y1/5+Yf8Av4KPtlr/AM/MP/fwUXQckuxPRUH2
+y1/5+Yf+/go+2Wv/AD8w/wDfwUXQckuxPRUH2y1/5+Yf+/go+2Wv/PzD/wB/BRdByS7E9ZZu2iu7
+u3t1El1JMCqnoo8tPmb0H8+gq79stf8An5h/7+Cj7Za/8/MP/fwUXQckuxRnvJZLa0ulme3iL7Lg
+BVyhPHO4cYbg/WrltZrbzSy+a8kkoUMWCjpnHQD1qo8GnvJKTegRSsWeFZVVGJGD057etXftlr/z
+8w/9/BRdByS7E9FQfbLX/n5h/wC/go+2Wv8Az8w/9/BRdByS7E9FQfbLX/n5h/7+Cj7Za/8APzD/
+AN/BRdByS7E9FQfbLX/n5h/7+Cj7Za/8/MP/AH8FF0HJLsT0VB9stf8An5h/7+Cj7Za/8/MP/fwU
+XQckuxPRUH2y1/5+Yf8Av4KPtlr/AM/MP/fwUXQckuxPRUH2y1/5+Yf+/go+2Wv/AD8w/wDfwUXQ
+ckuxPRUH2y1/5+Yf+/go+2Wv/PzD/wB/BRdByS7E9FQfbLX/AJ+Yf+/go+2Wv/PzD/38FF0HJLsT
+0VB9stf+fmH/AL+Cj7Za/wDPzD/38FF0HJLsT0VB9stf+fmH/v4KPtlr/wA/MP8A38FF0HJLsT0V
+B9stf+fmH/v4KPtlr/z8w/8AfwUXQckuxPRUH2y1/wCfmH/v4KPtlr/z8w/9/BRdByS7E9FQfbLX
+/n5h/wC/go+2Wv8Az8w/9/BRdByS7E9FQfbLX/n5h/7+Cj7Za/8APzD/AN/BRdByS7E9FQfbLX/n
+5h/7+Cii6Dkl2K/9k2P/ADw/8fb/ABo/smx/54f+Pt/jV2ilyrsX7ap/M/vKX9k2P/PD/wAfb/Gj
++ybH/nh/4+3+NXaKOVdg9tU/mf3lL+ybH/nh/wCPt/jR/ZNj/wA8P/H2/wAau0Ucq7B7ap/M/vKX
+9k2P/PD/AMfb/Gj+ybH/AJ4f+Pt/jV2ijlXYPbVP5n95S/smx/54f+Pt/jR/ZNj/AM8P/H2/xq7R
+RyrsHtqn8z+8pf2TY/8APD/x9v8AGj+ybH/nh/4+3+NXaKOVdg9tU/mf3lL+ybH/AJ4f+Pt/jR/Z
+Nj/zw/8AH2/xq7RRyrsHtqn8z+8pf2TY/wDPD/x9v8aP7Jsf+eH/AI+3+NXaKOVdg9tU/mf3lL+y
+bH/nh/4+3+NH9k2P/PD/AMfb/GrtFHKuwe2qfzP7yl/ZNj/zw/8AH2/xo/smx/54f+Pt/jV2ijlX
+YPbVP5n95S/smx/54f8Aj7f40f2TY/8APD/x9v8AGrtFHKuwe2qfzP7yl/ZNj/zw/wDH2/xo/smx
+/wCeH/j7f41doo5V2D21T+Z/eUv7Jsf+eH/j7f40f2TY/wDPD/x9v8au0Ucq7B7ap/M/vKX9k2P/
+ADw/8fb/ABo/smx/54f+Pt/jV2ijlXYPbVP5n95S/smx/wCeH/j7f40f2TY/88P/AB9v8au0Ucq7
+B7ap/M/vKX9k2P8Azw/8fb/Gj+ybH/nh/wCPt/jV2ijlXYPbVP5n95S/smx/54f+Pt/jR/ZNj/zw
+/wDH2/xq7RRyrsHtqn8z+8pf2TY/88P/AB9v8aP7Jsf+eH/j7f41doo5V2D21T+Z/eUv7Jsf+eH/
+AI+3+NH9k2P/ADw/8fb/ABq7RRyrsHtqn8z+8pf2TY/88P8Ax9v8aP7Jsf8Anh/4+3+NXaKOVdg9
+tU/mf3lL+ybH/nh/4+3+NH9k2P8Azw/8fb/GrtFHKuwe2qfzP7yl/ZNj/wA8P/H2/wAaP7Jsf+eH
+/j7f41doo5V2D21T+Z/eUv7Jsf8Anh/4+3+NH9k2P/PD/wAfb/GrtFHKuwe2qfzP7yl/ZNj/AM8P
+/H2/xo/smx/54f8Aj7f41doo5V2D21T+Z/eUv7Jsf+eH/j7f40f2TY/88P8Ax9v8au0Ucq7B7ap/
+M/vKX9k2P/PD/wAfb/Gj+ybH/nh/4+3+NXaKOVdg9tU/mf3lL+ybH/nh/wCPt/jR/ZNj/wA8P/H2
+/wAau0Ucq7B7ap/M/vKX9k2P/PD/AMfb/Gj+ybH/AJ4f+Pt/jV2ijlXYPbVP5n95S/smx/54f+Pt
+/jR/ZNj/AM8P/H2/xq7RRyrsHtqn8z+8pf2TY/8APD/x9v8AGj+ybH/nh/4+3+NXaKOVdg9tU/mf
+3lL+ybH/AJ4f+Pt/jR/ZNj/zw/8AH2/xq7RRyrsHtqn8z+8pf2TY/wDPD/x9v8aKu0Ucq7B7ap/M
+/vI/Mf8A54Sfmv8AjR5j/wDPCT81/wAamoqjIh8x/wDnhJ+a/wCNHmP/AM8JPzX/ABqaigCHzH/5
+4Sfmv+NHmP8A88JPzX/GpqKAIfMf/nhJ+a/40eY//PCT81/xqaigCHzH/wCeEn5r/jR5j/8APCT8
+1/xqaigCHzH/AOeEn5r/AI0eY/8Azwk/Nf8AGpqKAIfMf/nhJ+a/40eY/wDzwk/Nf8amooAh8x/+
+eEn5r/jR5j/88JPzX/GpqKAIfMf/AJ4Sfmv+NHmP/wA8JPzX/GpqKAIfMf8A54Sfmv8AjR5j/wDP
+CT81/wAamooAh8x/+eEn5r/jR5j/APPCT81/xqaigCHzH/54Sfmv+NHmP/zwk/Nf8amooAh8x/8A
+nhJ+a/40eY//ADwk/Nf8amooAh8x/wDnhJ+a/wCNHmP/AM8JPzX/ABqaigCHzH/54Sfmv+NHmP8A
+88JPzX/GpqKAIfMf/nhJ+a/40eY//PCT81/xqaigCHzH/wCeEn5r/jR5j/8APCT81/xqaigCHzH/
+AOeEn5r/AI0eY/8Azwk/Nf8AGpqKAIfMf/nhJ+a/40eY/wDzwk/Nf8amooAh8x/+eEn5r/jR5j/8
+8JPzX/GpqKAIfMf/AJ4Sfmv+NHmP/wA8JPzX/GpqKAIfMf8A54Sfmv8AjR5j/wDPCT81/wAamooA
+h8x/+eEn5r/jR5j/APPCT81/xqaigCHzH/54Sfmv+NHmP/zwk/Nf8amooAh8x/8AnhJ+a/40eY//
+ADwk/Nf8amooAh8x/wDnhJ+a/wCNHmP/AM8JPzX/ABqaigCHzH/54Sfmv+NHmP8A88JPzX/GpqKA
+IfMf/nhJ+a/40eY//PCT81/xqaigCHzH/wCeEn5r/jR5j/8APCT81/xqaigCHzH/AOeEn5r/AI0e
+Y/8Azwk/Nf8AGpqKAIfMf/nhJ+a/40eY/wDzwk/Nf8amooAh8x/+eEn5r/jRU1FABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU
+UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR
+QAUUUUAFMSVHkdFbLJjcPSmWzPLaIZAVcrzxgg1n2UXl3V3J5sp8puhb73B6+tAGtRWTBFNc2bXT
+XUyyHJAVsKMe1XrCZrizjkf7xHNAEUuoKsrRxQyzMnDbBwKsW83nx7/LePnBVxg1Te2urWaSW0KO
+kh3NG3r7VFdXzTaeXTfFIsgVgDgigDWoqjqMjp9m2Oy7pQDg4yKjVZLjULmJp5UjTBAVsdqANKis
+jzpo7a9hMrsYSNrk84PvTrhJorJbxbmUycMQW+U57YoAtrdk3r2xixtXcG3ZyPpUtvKZo9xjeM5x
+tcYNUUPm6sx5G6AdDgioFupo9MyJHLtKU3E5IFAG1RWTE0kd1D5Ru2QnDiUHH1p9ks1xcSs9xIEi
+lICg9ee/tQBp0UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA
+UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAf/Z
+			</helperscreenshot>
+		</mouseitem>
+		<keysequenceitem
+		KeySequence="Test"
+		duration="20ms"
+		enabled="True"
+		optional="False"
+		presstime="20ms"
+		repoItemActivation="EnsureVisible"
+		searchpropertyid="f46c6671-a26b-48d5-bac2-401b3ed7b75d">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="8b08387a-27a8-4386-a252-f130150b8e5e"
+			sourcename="Recorder">
+				<element
+				capabilities="webdocument"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="15"
+				prefcap="webdocument"
+				rect="6,120,1908,882"
+				role="container"
+				snapElem=""
+				uidroot="True"
+				valid="True"
+				visible="True">
+					<attribute
+					name="caption"
+					type="System.String">
+						Requisition Line - Edit - Oracle Fusion Cloud Applications
+					</attribute>
+					<attribute
+					name="browsername"
+					type="System.String">
+						Microsoft Edge
+					</attribute>
+					<attribute
+					name="browserversion"
+					type="System.String">
+						148.0.0.0
+					</attribute>
+					<attribute
+					name="domain"
+					type="System.String">
+						shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com
+					</attribute>
+					<attribute
+					name="fullscreen"
+					type="System.Boolean">
+						False
+					</attribute>
+					<attribute
+					name="page"
+					type="System.String">
+						create-edit-req-line
+					</attribute>
+					<attribute
+					name="pageurl"
+					type="System.String">
+						https://shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/create-edit-req-line?flow=create&amp;pageLayout=edgeToEdge
+					</attribute>
+					<attribute
+					name="path"
+					type="System.String">
+						/fscmUI/redwood/procurement/requisitions/tabbar/shopping/create-edit-req-line
+					</attribute>
+					<attribute
+					name="processid"
+					type="System.String">
+						14468
+					</attribute>
+					<attribute
+					name="state"
+					type="System.String">
+						complete
+					</attribute>
+					<dynamicaction
+					description="Enables the Chrome accessible renderer mode."
+					displayName="EnableAccessibleRenderer">
+					</dynamicaction>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="c2e5bb09-10f6-46e5-98b6-c4657b97cc04">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAH0AfQDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDpKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiqP9jWno//AH1R/Y1p6P8A99U7LuTeXYvUVR/sa09H/wC+qP7G
+tPR/++qLLuF5di9RVH+xrT0f/vqj+xrT0f8A76osu4Xl2L1FUf7GtPR/++qP7GtPR/8Avqiy7heX
+YvUVR/sa09H/AO+qP7GtPR/++qLLuF5di9RVH+xrT0f/AL6o/sa09H/76osu4Xl2L1FUf7GtPR/+
++qP7GtPR/wDvqiy7heXYvUVR/sa09H/76o/sa09H/wC+qLLuF5di9RVH+xrT0f8A76o/sa09H/76
+osu4Xl2L1FUf7GtPR/8Avqj+xrT0f/vqiy7heXYvUVR/sa09H/76o/sa09H/AO+qLLuF5di9RVH+
+xrT0f/vqj+xrT0f/AL6osu4Xl2L1FUf7GtPR/wDvqj+xrT0f/vqiy7heXYvUVR/sa09H/wC+qP7G
+tPR/++qLLuF5di9RVH+xrT0f/vqj+xrT0f8A76osu4Xl2L1FUf7GtPR/++qP7GtPR/8Avqiy7heX
+YvUVR/sa09H/AO+qP7GtPR/++qLLuF5di9RVH+xrT0f/AL6o/sa09H/76osu4Xl2L1FUf7GtPR/+
++qP7GtPR/wDvqiy7heXYvUVR/sa09H/76o/sa09H/wC+qLLuF5di9RVH+xrT0f8A76o/sa09H/76
+osu4Xl2L1FUf7GtPR/8Avqj+xrT0f/vqiy7heXYvUVR/sa09H/76o/sa09H/AO+qLLuF5di9RVH+
+xrT0f/vqj+xrT0f/AL6osu4Xl2L1FUf7GtPR/wDvqj+xrT0f/vqiy7heXYvUVR/sa09H/wC+qP7G
+tPR/++qLLuF5di9RVH+xrT0f/vqj+xrT0f8A76osu4Xl2L1FUf7GtPR/++qP7GtPR/8Avqiy7heX
+YvUVR/sa09H/AO+qP7GtPR/++qLLuF5di9RVH+xrT0f/AL6o/sa09H/76osu4Xl2L1FUf7GtPR/+
++qP7GtPR/wDvqiy7heXYvUVR/sa09H/76oosu4Xl2NCiiikUFFFFABRRRQAUUUUAFFFFABRRRQAU
+UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR
+RQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFF
+ABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUA
+FFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAU
+UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR
+RQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFF
+ABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUA
+FFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAU
+UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR
+RQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFF
+ABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAf//Z
+			</helperscreenshot>
+		</keysequenceitem>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="ccb108d9-42ad-4a6b-8403-e25d41d8ca6f"
+		sx="232"
+		sy="720"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="eb1189ec-043a-4e93-82de-1ffc1cb2c717"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, divtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="1"
+				prefcap="divtag"
+				rect="79,711,1300,48"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						oj-text-field-counter oj-textarea-counter-container
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						oj-textarea-counter-container oj-text-field-counter
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						div
+					</attribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//div[#'check-form-busy-context']/tag/div/div[8]/tag[@tagname='oj-vb-fragment']/tag[@tagname='oj-module']/tag[@tagname='oj-hcm-section-header']/div[1]/div/div/div[2]/div[1]/tag[@tagname='oj-dyn-form']/div/div/div/div/div[3]/div[2]/div[1]/tag[@tagname='oj-text-area']/div[1]/div[2]
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="90282c77-2548-44a7-98c1-90031c54ef72">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCADAAeIDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDoW++n
+1p9Mb76fWn0AFFFFABRRRQAUUUUAFRz/AHB/vr/6EKkqOf7g/wB9f/QhQBNRRRQAUUUlAC0UlLQA
+UUUUAFFFFABRRRQAUUnSkV1f7rBvoaAHUUUUAFFFFABRTHkjjAMjqgPTccU7cM4yM0ALRRRQAUUU
+UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQ
+BE330+tPpjffT60+gAooooAKKKKACiiigAqOf7g/31/9CFSVHP8AcH++v/oQoAmooooAKxLOZ7W4
+llb/AFDSlH/2T2NbdZ9jb7obmOaNgrytwRjI9aAEQga1MxPAiBz+VL/aMrRtNHaFoB/FvAJHriq9
+paTpeTRy7ivlFFfHBHanRSzQWRtGtZjIAVBC5U575oAde3krfZmgRijsCDuxu/2asy3kiNHEsBad
+13FNwwo+tVZraWCztMI0hhcMwXk0XcRkuY7preZ4mTDIuQy/gKALlrdGZ5IpIzHLH1XOePrVfUbi
+eOeBI4zguCCHxv8AapLBIQ7vFbzRHGCZM8/maTU0k3W8qRtII3ywUZOKAHS3siukKW5edl3Mm4YX
+8ada3ZmkeKSMxSpyVznj61XdpIr1bwQStHJHgqF+ZT7in2iyTX0l00bRoV2KHGCfwoAbrAbEJZWa
+ANmQLTrGPT2kElrgOB0yc/kasXNw0G0iCSVT12DJFUY0a41GKaK2eBEzvZl27vwoAuWl39phkk2b
+djEYznOKh/tIfZYpzCf3j7doOSKgtmmtVmt/s0ruzkqwHynPvUTo8OnWqshDrN908E8mgC8t7Is8
+cdxbmIScK28Hn0o+2yvLLFDbF2jbBO8AYqGZpL65gVYJY1jbczSLim29wYLy8PkyyAv1jGcUANv7
+lbrTGfZtdHCsp/hNWQ6DUo1aEbzH8sm7t9KpyW87WE7mJt8soYIBkgVbeNzqcLbG2CIgtjgUABv5
+XV5IbYyRISCxcDOOuBSzaksawskbOJlJUDrn0qlFbpbhori1uJCCcNHkgj8DVkw4uLExQusa7sgg
+nb9aAL8LO8StInlseq5zin0UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFF
+FFABRRRQAUUUUAFFFFABRRRQBE330+tPpjffT60+gAooooAKKKKACiiigAqOf7g/31/9CFSVHP8A
+cH++v/oQoAmooooAKKKKACiiigAooooAKKKKACiiigAooooAKhuLZLgJvLDYwYY9amooAKhht0hl
+lkUsTKcnNTUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUU
+AFFFFABRRRQAUUUUAFFFFABRRRQBE330+tPpjffT60+gAooooAKKKKACiiigAqOf7g/31/8AQhUl
+Rz/cH++v/oQoAmooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii
+gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA
+Im++n1p9Mb76fWn0AFFFFABRRRQAUUUUAFRz/cH++v8A6EKkqOf7g/31/wDQhQBNRRRQAUUUUAFF
+FFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUU
+UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUARN99PrT6Y330+tPoAKKKKACiii
+gAooooAKo6neG28lFiMhkbIAOOhBxV6szVf+P7T/APrp/VamTstDajFSmlLbX8hf7Uuv+gZN+v8A
+hR/al1/0DJv1/wAK1KKLPuP2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/Fm
+X/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFF
+n3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6
+Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0D
+Jv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8A
+k/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCF
+alFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/t
+S6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al
+1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2
+lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36
+/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/
+wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/Fm
+X/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFF
+n3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/wo/tS6/6
+Bk36/wCFalFFn3D2lP8Ak/FmX/al1/0DJv1/worUoos+4e0p/wAn4sib76fWn0xvvp9afVGAUUUU
+AFFFFABRRRQAVmar/wAf2n/9dP6rWnWZqv8Ax/af/wBdP6rUT2N8P/EXz/I1aKKKswCiiigAoooo
+AKKKKACiiigAooooAKKKKACiiigAooooAKxbDzNNsLedd0lm8StKvUxEgZYeq+o7dRW1VXS/+QZa
+f9cU/wDQRQBYVldQyMGVhkEHIIp1Zrq2lOZI1LWLHLoBkwn+8o/u+o7dRWgrK6hkYMrDIIOQRQA6
+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKK
+KKAIm++n1p9Mb76fWn0AFFFFABRRRQAUUUUAFZmq/wDH9p//AF0/qtadZmq/8f2n/wDXT+q1E9jf
+D/xF8/yNWiiirMAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACsS11No7C28iLzIYIo/
+tEnOF4GQMdSM5PoBW3SMqupV1DKwwQRkEUAZ8hmOpmF7uSOKVN0IRUxkfeHIJJ6H8T6VbtLZLS3W
+CMkqpJBOO5J7ADvUNtp0duYyZZpfKAEYdhhOCOAAOx71coAKKKKACiiigAooooAKKKKACiiigAoo
+ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAib76fWn0xvvp9afQAUUUUAFFF
+FABRRRQAVl6uSLuwKjJEnA/Fa1Kq3tjFe7PNZxszjaR3/wD1VMldaGtGSjNN/wBaE4uYe8iqfRjg
+ij7RB/z2j/76FZ/9hWv/AD0m/Mf4Uf2Fa/8APSb8x/hReXYrkpfzfh/wTQ+0Qf8APaP/AL6FH2iD
+/ntH/wB9Cs/+wrX/AJ6TfmP8KP7Ctf8AnpN+Y/wovLsHJS/m/D/gmh9og/57R/8AfQo+0Qf89o/+
++hWf/YVr/wA9JvzH+FH9hWv/AD0m/Mf4UXl2Dkpfzfh/wTQ+0Qf89o/++hR9og/57R/99Cs/+wrX
+/npN+Y/wo/sK1/56TfmP8KLy7ByUv5vw/wCCaH2iD/ntH/30KPtEH/PaP/voVn/2Fa/89JvzH+FH
+9hWv/PSb8x/hReXYOSl/N+H/AATQ+0Qf89o/++hR9og/57R/99Cs/wDsK1/56TfmP8KP7Ctf+ek3
+5j/Ci8uwclL+b8P+CaH2iD/ntH/30KPtEH/PaP8A76FZ/wDYVr/z0m/Mf4Uf2Fa/89JvzH+FF5dg
+5KX834f8E0PtEH/PaP8A76FH2iD/AJ7R/wDfQrP/ALCtf+ek35j/AAo/sK1/56TfmP8ACi8uwclL
++b8P+CaH2iD/AJ7R/wDfQo+0Qf8APaP/AL6FZ/8AYVr/AM9JvzH+FH9hWv8Az0m/Mf4UXl2Dkpfz
+fh/wTQ+0Qf8APaP/AL6FH2iD/ntH/wB9Cs/+wrX/AJ6TfmP8KP7Ctf8AnpN+Y/wovLsHJS/m/D/g
+mh9og/57R/8AfQo+0Qf89o/++hWf/YVr/wA9JvzH+FH9hWv/AD0m/Mf4UXl2Dkpfzfh/wTQ+0Qf8
+9o/++hR9og/57R/99Cs/+wrX/npN+Y/wo/sK1/56TfmP8KLy7ByUv5vw/wCCaH2iD/ntH/30KPtE
+H/PaP/voVn/2Fa/89JvzH+FH9hWv/PSb8x/hReXYOSl/N+H/AATQ+0Qf89o/++hR9og/57R/99Cs
+/wDsK1/56TfmP8KP7Ctf+ek35j/Ci8uwclL+b8P+CaH2iD/ntH/30KPtEH/PaP8A76FZ/wDYVr/z
+0m/Mf4Uf2Fa/89JvzH+FF5dg5KX834f8E0PtEH/PaP8A76FH2iD/AJ7R/wDfQrP/ALCtf+ek35j/
+AAo/sK1/56TfmP8ACi8uwclL+b8P+CaH2iD/AJ7R/wDfQo+0Qf8APaP/AL6FZ/8AYVr/AM9JvzH+
+FH9hWv8Az0m/Mf4UXl2Dkpfzfh/wTQ+0Qf8APaP/AL6FH2iD/ntH/wB9Cs/+wrX/AJ6TfmP8KP7C
+tf8AnpN+Y/wovLsHJS/m/D/gmh9og/57R/8AfQo+0Qf89o/++hWf/YVr/wA9JvzH+FH9hWv/AD0m
+/Mf4UXl2Dkpfzfh/wTQ+0Qf89o/++hR9og/57R/99Cs/+wrX/npN+Y/wo/sK1/56TfmP8KLy7ByU
+v5vw/wCCaH2iD/ntH/30KPtEH/PaP/voVn/2Fa/89JvzH+FH9hWv/PSb8x/hReXYOSl/N+H/AATQ
++0Qf89o/++hR9og/57R/99Cs/wDsK1/56TfmP8KP7Ctf+ek35j/Ci8uwclL+b8P+CaH2iD/ntH/3
+0KPtEH/PaP8A76FZ/wDYVr/z0m/Mf4Uf2Fa/89JvzH+FF5dg5KX834f8E0PtEH/PaP8A76FH2iD/
+AJ7R/wDfQrP/ALCtf+ek35j/AAo/sK1/56TfmP8ACi8uwclL+b8P+CaH2iD/AJ7R/wDfQo+0Qf8A
+PaP/AL6FZ/8AYVr/AM9JvzH+FH9hWv8Az0m/Mf4UXl2Dkpfzfh/wTQ+0Qf8APaP/AL6FFZ/9hWv/
+AD0m/Mf4UUXl2Dkpfzfh/wAE0G++n1p9Mb76fWn1RgFFFFABRRRQAUUUUAFFFISACScAUALRUYlJ
+5WJ2HY8D+Zo8x/8AnhJ+a/40ASUVH5j/APPCT81/xo8x/wDnhJ+a/wCNAElFR+Y//PCT81/xo8x/
++eEn5r/jQBJRUfmP/wA8JPzX/GjzH/54Sfmv+NAElFR+Y/8Azwk/Nf8AGjzH/wCeEn5r/jQBJRUf
+mP8A88JPzX/GjzH/AOeEn5r/AI0ASUVH5j/88JPzX/GjzH/54Sfmv+NAElFR+Y//ADwk/Nf8aPMf
+/nhJ+a/40ASUVH5j/wDPCT81/wAaPMf/AJ4Sfmv+NAElFR+Y/wDzwk/Nf8aPMf8A54Sfmv8AjQBJ
+RUfmP/zwk/Nf8aPMf/nhJ+a/40ASUVH5j/8APCT81/xo8x/+eEn5r/jQBJRUfmP/AM8JPzX/ABo8
+x/8AnhJ+a/40ASUVH5j/APPCT81/xo8x/wDnhJ+a/wCNAElFR+Y//PCT81/xo8x/+eEn5r/jQBJR
+UfmP/wA8JPzX/GjzH/54Sfmv+NAElFR+Y/8Azwk/Nf8AGjzH/wCeEn5r/jQBJRUfmP8A88JPzX/G
+jzH/AOeEn5r/AI0ASUVH5j/88JPzX/GjzH/54Sfmv+NAElFR+Y//ADwk/Nf8aPMf/nhJ+a/40ASU
+VH5j/wDPCT81/wAaPMf/AJ4Sfmv+NAElFR+Y/wDzwk/Nf8aPMf8A54Sfmv8AjQBJRUfmP/zwk/Nf
+8aPMf/nhJ+a/40ASUVH5j/8APCT81/xo8x/+eEn5r/jQBJRUfmP/AM8JPzX/ABo8x/8AnhJ+a/40
+ASUVH5j/APPCT81/xooAVvvp9afTG++n1p9ABRRRQAUUUUAFFFFABUc/MYHYsoP5ipKjn+4P99f/
+AEIUATUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAETffT60+
+mN99PrT6ACiiigAooooAKKKKACo5/uD/AH1/9CFSVHP9wf76/wDoQoAmooooAKKKrW15FcySRpkN
+GcEHvQBZoqBblGu2tsNvVd2e1T0AFFMklSLbvbG5go9zT6ACiimSSpEUDtje21fc0APooooAKKgu
+7pbVVLI7bm2gKMnNRLqMZlWOSGaEscAyLgE0AXKKKKACiiigAoqJZSbhovKcADO8j5TUtABRRRQA
+UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR
+RRQB/9k=
+			</helperscreenshot>
+		</mouseitem>
+		<keysequenceitem
+		KeySequence="Test"
+		duration="20ms"
+		enabled="True"
+		optional="False"
+		presstime="20ms"
+		repoItemActivation="EnsureVisible"
+		searchpropertyid="cef0e885-0dcb-4234-959d-6703f1b32674">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="8b08387a-27a8-4386-a252-f130150b8e5e"
+			sourcename="Recorder">
+				<element
+				capabilities="webdocument"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="15"
+				prefcap="webdocument"
+				rect="6,120,1908,882"
+				role="container"
+				snapElem=""
+				uidroot="True"
+				valid="True"
+				visible="True">
+					<attribute
+					name="caption"
+					type="System.String">
+						Requisition Line - Edit - Oracle Fusion Cloud Applications
+					</attribute>
+					<attribute
+					name="browsername"
+					type="System.String">
+						Microsoft Edge
+					</attribute>
+					<attribute
+					name="browserversion"
+					type="System.String">
+						148.0.0.0
+					</attribute>
+					<attribute
+					name="domain"
+					type="System.String">
+						shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com
+					</attribute>
+					<attribute
+					name="fullscreen"
+					type="System.Boolean">
+						False
+					</attribute>
+					<attribute
+					name="page"
+					type="System.String">
+						create-edit-req-line
+					</attribute>
+					<attribute
+					name="pageurl"
+					type="System.String">
+						https://shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com/fscmUI/redwood/procurement/requisitions/tabbar/shopping/create-edit-req-line?flow=create&amp;pageLayout=edgeToEdge
+					</attribute>
+					<attribute
+					name="path"
+					type="System.String">
+						/fscmUI/redwood/procurement/requisitions/tabbar/shopping/create-edit-req-line
+					</attribute>
+					<attribute
+					name="processid"
+					type="System.String">
+						14468
+					</attribute>
+					<attribute
+					name="state"
+					type="System.String">
+						complete
+					</attribute>
+					<dynamicaction
+					description="Enables the Chrome accessible renderer mode."
+					displayName="EnableAccessibleRenderer">
+					</dynamicaction>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="28f33624-955e-4388-9b06-cb63b6461ec8">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAH0AfQDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDpKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKK
+ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA
+KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo
+oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+igAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoqPM//POP/vs/4UZn/wCecf8A
+32f8KAJKKjzP/wA84/8Avs/4UZn/AOecf/fZ/wAKAJKKjzP/AM84/wDvs/4UZn/55x/99n/CgCSi
+o8z/APPOP/vs/wCFGZ/+ecf/AH2f8KAJKKjzP/zzj/77P+FGZ/8AnnH/AN9n/CgCSio8z/8APOP/
+AL7P+FGZ/wDnnH/32f8ACgCSio8z/wDPOP8A77P+FGZ/+ecf/fZ/woAkoqPM/wDzzj/77P8AhRmf
+/nnH/wB9n/CgCSio8z/884/++z/hRmf/AJ5x/wDfZ/woAkoqPM//ADzj/wC+z/hRmf8A55x/99n/
+AAoAkoqPM/8Azzj/AO+z/hRmf/nnH/32f8KAJKKjzP8A884/++z/AIUZn/55x/8AfZ/woAkoqPM/
+/POP/vs/4UZn/wCecf8A32f8KAJKKjzP/wA84/8Avs/4UZn/AOecf/fZ/wAKAJKKjzP/AM84/wDv
+s/4UZn/55x/99n/CgCSio8z/APPOP/vs/wCFGZ/+ecf/AH2f8KAJKKjzP/zzj/77P+FGZ/8AnnH/
+AN9n/CgCSio8z/8APOP/AL7P+FGZ/wDnnH/32f8ACgCSio8z/wDPOP8A77P+FGZ/+ecf/fZ/woAk
+oqPM/wDzzj/77P8AhRmf/nnH/wB9n/CgCSio8z/884/++z/hRmf/AJ5x/wDfZ/woAkoqPM//ADzj
+/wC+z/hRmf8A55x/99n/AAoAkoqPM/8Azzj/AO+z/hRmf/nnH/32f8KAJKKjzP8A884/++z/AIUZ
+n/55x/8AfZ/woAkoqPM//POP/vs/4UZn/wCecf8A32f8KAJKKjzP/wA84/8Avs/4UZn/AOecf/fZ
+/wAKAJKKjzP/AM84/wDvs/4UZn/55x/99n/CgCSio8z/APPOP/vs/wCFGZ/+ecf/AH2f8KAJKKjz
+P/zzj/77P+FGZ/8AnnH/AN9n/CgCSio8z/8APOP/AL7P+FGZ/wDnnH/32f8ACgCSio8z/wDPOP8A
+77P+FGZ/+ecf/fZ/woAkoqPM/wDzzj/77P8AhRQBNRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR
+QAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFA
+BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU
+UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR
+QAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFA
+BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU
+UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR
+QAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFA
+BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU
+UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR
+QAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFA
+BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU
+UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR
+QAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFA
+BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAF
+FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU
+UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAEOJ/+ekf/fB/xoxP/wA9
+I/8Avg/41JRQBHif/npH/wB8H/GjE/8Az0j/AO+D/jUlFAEeJ/8AnpH/AN8H/GjE/wDz0j/74P8A
+jUlFAEeJ/wDnpH/3wf8AGjE//PSP/vg/41JRQBHif/npH/3wf8aMT/8APSP/AL4P+NSUUAR4n/56
+R/8AfB/xoxP/AM9I/wDvg/41JRQBHif/AJ6R/wDfB/xoxP8A89I/++D/AI1JRQBHif8A56R/98H/
+ABoxP/z0j/74P+NSUUAR4n/56R/98H/GjE//AD0j/wC+D/jUlFAEeJ/+ekf/AHwf8aMT/wDPSP8A
+74P+NSUUAR4n/wCekf8A3wf8aMT/APPSP/vg/wCNSUUAR4n/AOekf/fB/wAaMT/89I/++D/jUlFA
+EeJ/+ekf/fB/xoxP/wA9I/8Avg/41JRQBHif/npH/wB8H/GjE/8Az0j/AO+D/jUlFAEeJ/8AnpH/
+AN8H/GjE/wDz0j/74P8AjUlFAEeJ/wDnpH/3wf8AGjE//PSP/vg/41JRQBHif/npH/3wf8aMT/8A
+PSP/AL4P+NSUUAR4n/56R/8AfB/xoxP/AM9I/wDvg/41JRQBHif/AJ6R/wDfB/xoxP8A89I/++D/
+AI1JRQBHif8A56R/98H/ABoxP/z0j/74P+NSUUAR4n/56R/98H/GjE//AD0j/wC+D/jUlFAEeJ/+
+ekf/AHwf8aMT/wDPSP8A74P+NSUUAR4n/wCekf8A3wf8aMT/APPSP/vg/wCNSUUAR4n/AOekf/fB
+/wAaMT/89I/++D/jUlFAEeJ/+ekf/fB/xoxP/wA9I/8Avg/41JRQBHif/npH/wB8H/GjE/8Az0j/
+AO+D/jUlFAEeJ/8AnpH/AN8H/GjE/wDz0j/74P8AjUlFAEeJ/wDnpH/3wf8AGjE//PSP/vg/41JR
+QBHif/npH/3wf8aMT/8APSP/AL4P+NSUUAR4n/56R/8AfB/xoxP/AM9I/wDvg/41JRQBHif/AJ6R
+/wDfB/xoxP8A89I/++D/AI1JRQBHif8A56R/98H/ABoqSigAoqj/AGbJ/wA/9x/30aP7Nk/5/wC4
+/wC+jTsu5N32L1FUf7Nk/wCf+4/76NH9myf8/wDcf99Giy7hd9i9RVH+zZP+f+4/76NH9myf8/8A
+cf8AfRosu4XfYvUVR/s2T/n/ALj/AL6NH9myf8/9x/30aLLuF32L1FUf7Nk/5/7j/vo0f2bJ/wA/
+9x/30aLLuF32L1FUf7Nk/wCf+4/76NH9myf8/wDcf99Giy7hd9i9RVH+zZP+f+4/76NH9myf8/8A
+cf8AfRosu4XfYvUVR/s2T/n/ALj/AL6NH9myf8/9x/30aLLuF32L1FUf7Nk/5/7j/vo0f2bJ/wA/
+9x/30aLLuF32L1FUf7Nk/wCf+4/76NH9myf8/wDcf99Giy7hd9i9RVH+zZP+f+4/76NH9myf8/8A
+cf8AfRosu4XfYvUVR/s2T/n/ALj/AL6NH9myf8/9x/30aLLuF32L1FUf7Nk/5/7j/vo0f2bJ/wA/
+9x/30aLLuF32L1FUf7Nk/wCf+4/76NH9myf8/wDcf99Giy7hd9i9RVH+zZP+f+4/76NH9myf8/8A
+cf8AfRosu4XfYvUVR/s2T/n/ALj/AL6NH9myf8/9x/30aLLuF32L1FUf7Nk/5/7j/vo0f2bJ/wA/
+9x/30aLLuF32L1FUf7Nk/wCf+4/76NH9myf8/wDcf99Giy7hd9i9RVH+zZP+f+4/76NH9myf8/8A
+cf8AfRosu4XfYvUVR/s2T/n/ALj/AL6NH9myf8/9x/30aLLuF32L1FUf7Nk/5/7j/vo0f2bJ/wA/
+9x/30aLLuF32L1FUf7Nk/wCf+4/76NH9myf8/wDcf99Giy7hd9i9RVH+zZP+f+4/76NH9myf8/8A
+cf8AfRosu4XfYvUVR/s2T/n/ALj/AL6NH9myf8/9x/30aLLuF32L1FUf7Nk/5/7j/vo0f2bJ/wA/
+9x/30aLLuF32L1FUf7Nk/wCf+4/76NH9myf8/wDcf99Giy7hd9i9RVH+zZP+f+4/76NH9myf8/8A
+cf8AfRosu4XfYvUVR/s2T/n/ALj/AL6NH9myf8/9x/30aLLuF32L1FUf7Nk/5/7j/vo0f2bJ/wA/
+9x/30aLLuF32L1FUf7Nk/wCf+4/76NH9myf8/wDcf99Giy7hd9i9RVH+zZP+f+4/76NH9myf8/8A
+cf8AfRosu4XfYvUVR/s2T/n/ALj/AL6NFFl3C77GhRRRSKCiiigAooooAKKKKACiiigAooooAKKK
+KACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooo
+AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA
+ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACi
+iigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK
+KACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooo
+AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA
+ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACi
+iigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK
+KACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooo
+AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA
+ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACi
+iigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK
+KACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooo
+AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA
+ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACi
+iigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK
+KACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooo
+AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiqv8AaNp/z8JR/aNp/wA/CU7MXMu5aoqr/aNp
+/wA/CUf2jaf8/CUWYcy7lqiqv9o2n/PwlH9o2n/PwlFmHMu5aoqr/aNp/wA/CUf2jaf8/CUWYcy7
+lqiqv9o2n/PwlH9o2n/PwlFmHMu5aoqr/aNp/wA/CUf2jaf8/CUWYcy7lqiqv9o2n/PwlH9o2n/P
+wlFmHMu5aoqr/aNp/wA/CUf2jaf8/CUWYcy7lqiqv9o2n/PwlH9o2n/PwlFmHMu5aoqr/aNp/wA/
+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
+AH7b/Cjzl/uyf9+2/wAKmooAh85f7sn/AH7b/Cjzl/uyf9+2/wAKmooAh85f7sn/AH7b/Cjzl/uy
+f9+2/wAKmooAh85f7sn/AH7b/Cjzl/uyf9+2/wAKmooAh85f7sn/AH7b/Cjzl/uyf9+2/wAKmooA
+h85f7sn/AH7b/Cjzl/uyf9+2/wAKmooAh85f7sn/AH7b/Cjzl/uyf9+2/wAKmooAh85f7sn/AH7b
+/Cjzl/uyf9+2/wAKmooAh85f7sn/AH7b/Cjzl/uyf9+2/wAKmooAh85f7sn/AH7b/CipqKACiiig
+AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAC
+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKK
+KKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooo
+oAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiig
+AooooAKKKKACiiigAooooAKKKKACiiigD//Z
+			</helperscreenshot>
+		</keysequenceitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		NotesSection.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

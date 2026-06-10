@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="c371067d-1ce6-4c9f-bc91-3ec01806179c"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="SubmitButton"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+		<var
+		id="4a5e2e49-4f94-4b51-b139-5aecb3b9de89"
+		name="RequisitionId">
+		</var>
+	</variables>
+	<recorditems>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="100ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="2590f3d4-de44-43a4-90cd-955655b02773"
+		sx="1759"
+		sy="326"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="f9f66c36-3890-49df-8ea6-2a93ac536171"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, buttontag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="0"
+				prefcap="buttontag"
+				rect="1708,297,118,54"
+				role="button"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="class"
+					type="System.String">
+						BaseButtonStyles_styles_base__jvi3ds0 BaseButtonStyles_styles_sizes_sm__jvi3ds2d BaseButtonStyles_styles_variants_callToAction_base__jvi3ds13 BaseButtonStyles_styles_styled__jvi3ds1 BaseButtonStyles_styles_styledOutline__jvi3ds2 BaseButtonStyles_styles_variants_callToAction_pseudohover__jvi3ds18
+					</attribute>
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+						Submit
+					</attribute>
+					<attribute
+					name="safeclass"
+					type="System.String">
+						BaseButtonStyles_styles_base__jvi3ds0 BaseButtonStyles_styles_sizes_sm__jvi3ds2d BaseButtonStyles_styles_styled__jvi3ds1 BaseButtonStyles_styles_styledOutline__jvi3ds2 BaseButtonStyles_styles_variants_callToAction_base__jvi3ds13
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						button
+					</attribute>
+					<attribute
+					name="autofocus"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="disabled"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="type"
+					type="System.String">
+						submit
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="aria-label"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="buttontype"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="style"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="tabindex"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//tag[#'oj_gop1_h_primaryAction']/button[@innertext='Submit']
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="d0e3bf18-f86b-4bca-b542-96a4c80e6e38">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCABoAYYDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDPoooq
+jIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiig
+AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAN25/48bL/AK5j+Qp+lf8AHy3+4f5imXP/
+AB42X/XMfyFP0r/j5b/cP8xUmpop9xfpRQn3F+lFAHHUUUVRkFFFFABRRRQAUUUUAFFFFABRRRQA
+UUUUAFFFFABRRRQAUUUUAFFFFD2KirtIKK2tIsIXtxPKocsTgHoBWh9ktv8An3i/74FZpyaudUoU
+YycddPT/ACOVorqvslt/z7xf98Cj7Jbf8+8X/fAp3kTah2f4f5HK0V1X2S2/594v++BR9ktv+feL
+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
+			</helperscreenshot>
+		</mouseitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		SubmitButton.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

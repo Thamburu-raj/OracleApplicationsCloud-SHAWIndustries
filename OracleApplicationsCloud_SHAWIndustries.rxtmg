@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<modulegroupdoc
+rxversion="12.0">
+	<testsuiteentryhierarchy>
+		<flatlistofchildren>
+			<modulegroups
+			id="88a35aa1-b56a-4cc8-b747-3374835f33bc"
+			name="OracleApplicationsCloud_SHAWIndustries">
+			</modulegroups>
+		</flatlistofchildren>
+		<childhierarchy>
+			<modulegroups
+			id="88a35aa1-b56a-4cc8-b747-3374835f33bc"
+			name="OracleApplicationsCloud_SHAWIndustries">
+			</modulegroups>
+		</childhierarchy>
+	</testsuiteentryhierarchy>
+</modulegroupdoc>

@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Success"
+		duration="10.67s"
+		durationms="10665"
+		type="root"
+		rid="1f1f8998fc0aeb7c"
+		totalerrorcount="0"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 16:29:15"
+		timestampiso="2026-06-02T10:59:15"
+		endtime="02-06-2026 16:29:26"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="DeliveryAndBillingDetailsModuleSteps">
+		<detail>
+			DeliveryAndBillingDetailsModuleSteps
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:10.650"
+			timeRelativeToTestModuleStartTime="00:10.650"
+			timeWallClock="16:29:26"
+			time="00:10.650"
+			level="Info"
+			category="User">
+			<message>
+				Requisition Id Text: Requisition REQ-WAT0000000606, Line 11
+			</message>
+			<metainfo
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\DeliveryAndBillingDetailsModuleSteps.UserCode.cs"
+				codeline="42"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="00:10.659"
+			timeRelativeToTestModuleStartTime="00:10.659"
+			timeWallClock="16:29:26"
+			time="00:10.659"
+			level="Info"
+			category="User">
+			<message>
+				Expected Requisition ID: REQ-WAT0000000606
+			</message>
+			<metainfo
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\DeliveryAndBillingDetailsModuleSteps.UserCode.cs"
+				codeline="44"
+				loglvl="Info">
+			</metainfo>
+		</item>
+	</activity>
+</report>

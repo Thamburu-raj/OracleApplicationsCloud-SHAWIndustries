@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="1.3m"
+		durationms="75286"
+		type="root"
+		rid="1a91473c3d4b78f2"
+		totalerrorcount="2"
+		totalwarningcount="1"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="02-06-2026 18:48:43"
+		timestampiso="2026-06-02T13:18:43"
+		endtime="02-06-2026 18:50:03"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="DeliveryAndBillingDetailsModuleSteps">
+		<detail>
+			DeliveryAndBillingDetailsModuleSteps
+		</detail>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:19.519"
+			timeRelativeToTestModuleStartTime="00:19.519"
+			timeWallClock="18:49:02"
+			time="00:19.519"
+			level="Warn"
+			category="Data">
+			<message>
+				The following module variables are not bound to a data column:<br/>RequisitionId
+			</message>
+			<metainfo
+				loglvl="Warn">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:15.283"
+			timeRelativeToTestModuleStartTime="01:15.283"
+			timeWallClock="18:49:58"
+			time="01:15.283"
+			level="Error"
+			category="Module">
+			<message>
+				The test run has been aborted by the user.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:20.040"
+			timeRelativeToTestModuleStartTime="01:20.040"
+			timeWallClock="18:50:03"
+			time="01:20.040"
+			level="Info"
+			category="User"
+			errimg="images_Delivery_7d8c959b\Delivery_7d8c959b_62d158db_trace.jpg"
+			errthumb="images_Delivery_7d8c959b\Delivery_7d8c959b_62d158db_trace_thumb.jpg">
+			<message>
+				Item 'OjSse2HPageSubtitle' was found using Robust path.
+			</message>
+			<metainfo
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\DeliveryAndBillingDetailsModuleSteps.UserCode.cs"
+				codeline="40"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:20.197"
+			timeRelativeToTestModuleStartTime="01:20.197"
+			timeWallClock="18:50:03"
+			time="01:20.197"
+			level="Info"
+			category="User"
+			errimg="images_Delivery_7d8c959b\Delivery_7d8c959b_0e05f89c_trace.jpg"
+			errthumb="images_Delivery_7d8c959b\Delivery_7d8c959b_0e05f89c_trace_thumb.jpg">
+			<message>
+				
+			</message>
+			<metainfo
+				itemindex="1"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\DeliveryAndBillingDetailsModuleSteps.cs"
+				codeline="98"
+				loglvl="Info">
+			</metainfo>
+		</item>
+		<item
+			timeRelativeToTestSuiteStartTime="01:20.197"
+			timeRelativeToTestModuleStartTime="01:20.197"
+			timeWallClock="18:50:03"
+			time="01:20.197"
+			level="Error"
+			category="Module"
+			errimg="images_Delivery_7d8c959b\Delivery_7d8c959b_0e05f89c_trace.jpg"
+			errthumb="images_Delivery_7d8c959b\Delivery_7d8c959b_0e05f89c_trace_thumb.jpg">
+			<message>
+				The module has failed because one or more actions have failed.
+			</message>
+			<metainfo
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>

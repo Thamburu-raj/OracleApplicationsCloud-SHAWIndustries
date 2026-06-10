@@ -1,0 +1,389 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="7904a004-be08-4255-a1c3-feb9f2412599"
+mode="Desktop">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="RightArraowbarClick"
+	namespace="OracleApplicationsCloud_SHAWIndustries">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+		<mouseitem
+		action="Down"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="08ee2600-dd51-476e-ad8a-e95ce948b083"
+		sx="1583"
+		sy="505"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="597b6d81-817f-4cc9-b243-0c774270cf32"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, pathtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="3"
+				prefcap="pathtag"
+				rect="1578,499,15,24"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						path
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="d"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//div[#'clusters-right-nav']/svg/path[4]
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="ae474965-984b-475c-8d39-8070c910fae6">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAA8ADwDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwChRRRW
+hyhRRRRdFqEnqkFFFFF0Jxkt0AooooJCiiigY6IK0qK5wpYAn0FXb/TvJXzYctH3HXH/ANaqFXNO
+ia+uVhaVkMUTtE46ocr+Y9vesrJybZ2upKNKCi2t/wA2U6KsXcJikZZFEUq/ejB4P+0vqp/TpVem
+klPTsTOU5UHzu+q/JhRRRWhyBRRRQAqqXYKoyScAVtaZZ/ZL+Lccu8Mm70HzJWKjFHV1OCpyKvWm
+qCO/a4u34WFgqqOp3LwB61lrzM7bJ0oO60v113NvUbCK/g2P8rrykgHKn/D1FcvLFLbzNBOu2Vfy
+I9R7Vt22oXOo2F0IcQ3cfKADdx1HXjsR+tYst1NeiN55jJt5XKqMZ+gqluZTfuWvoMoooqznCiii
+gQUUCigBY3kikMkMjRuVKkrjJH+RSep7kkn60UUDuFFFFAj/2Q==
+			</helperscreenshot>
+		</mouseitem>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="2196ea3c-9f10-4963-83a5-415de8a1efdf"
+		sx="1582"
+		sy="514"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="8e5b272b-3594-45ac-9565-97232e5e4cfd"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, pathtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="2"
+				prefcap="pathtag"
+				rect="1578,499,15,24"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						path
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="d"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//div[#'clusters-right-nav']/svg/path[3]
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="410401aa-f8eb-4cf0-ae00-e28870d0d3fc">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAA8ADwDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwChRRRW
+hyhRRRRdFqEnqkFFFFF0Jxkt0AooooJCiiigY6IK0qK5wpYAn0FXb/TvJXzYctH3HXH/ANaqFaOm
+XrIy28gLI3C98f8A1qysnJ3O11JRpQUW1v8AmZ1FX9UslgPmxkBGONvofaqFNJKenYmU5yoPmd9V
++TCiiitDkCiiigBVUuwVRkk4ArStdPuIbiR4HDTRRo3ln7rglsjPY8DBrNRijq6nBU5FbehXElzd
+XTyEZ2Rjge7VlqpM7Wk6UHdaX/MyLm6e6lLSAqVJGw8bPb61FXQaxpX2rNzbAC4A5HQSD0Pv6H/I
+55TnPBBBwQRgg+hql8RnKyotea/Ji0UUVZzBRRRQIK0dHu4bJbyaZsKFjAA6sfm4HvWcKTau7dgZ
+HfFDVyouzudBLqs0mkfbbWNNyNiVHy2wdD0/A/SsO5ne6uPPkWJXIw3lqRu9M8mo0v5rR3gi27Jw
+A4YZ9R06dKFUKoUdAMUki5S0FooopmR//9k=
+			</helperscreenshot>
+		</mouseitem>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="1f5b8445-e7af-4d8d-8a29-9d26507e5653"
+		sx="1585"
+		sy="510"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="597b6d81-817f-4cc9-b243-0c774270cf32"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, pathtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="3"
+				prefcap="pathtag"
+				rect="1578,499,15,24"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						path
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="d"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//div[#'clusters-right-nav']/svg/path[4]
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="13254259-278b-45a2-95c1-1e9791ee4f71">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAA8ADwDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwChRRRW
+hyhRRRRdFqEnqkFFFFF0Jxkt0AooooJCiiigY6IK0qK5wpYAn0FXb/TvJXzYctH3HXH/ANaqFXbL
+Ujbp5ciPKh4VVGWyeMAd6ysnJ3O11JRpQUW1v+ZSoq5fW8QjS6tnVoZOgHaqdNJKenYmUpyoPmd9
+V+TCiiitDkCiiigBVUuwVRkk4ArVSzS0iiLkGVpoh9PnXgVlIxR1dTgqcirH2mW5vrZpD0mjwB0H
+zCsr2kzt5VKlBprS/XzNHWdKYlrq0Uls7pIh/F6sPf8An9euIrBlDKcg121czrMdlua7s7q3LHmW
+JZF+b/aHPX27/XrS3uZybcOVd7lCiiirOYKKKKBBSoxjkjkUBijq+CcZwQf6UgooHsW7PUZotTW6
+uZMiX5JOyqD0x6AH+ZqvciFbuYWzB4CdyFegz1H4HP4YplFKxTldWYUUUUyD/9k=
+			</helperscreenshot>
+		</mouseitem>
+		<mouseitem
+		action="Click"
+		button="Left"
+		duration="300ms"
+		enabled="True"
+		loc="Center"
+		movetime="300ms"
+		optional="False"
+		searchpropertyid="6a22c6fb-9159-481d-a828-be3aade68a05"
+		sx="1585"
+		sy="510"
+		warnoutofbounds="False">
+			<comment>
+			</comment>
+			<bindings>
+			</bindings>
+			<info
+			id="8e5b272b-3594-45ac-9565-97232e5e4cfd"
+			sourcename="Recorder">
+				<element
+				capabilities="webelement, pathtag"
+				dontcache="True"
+				enabled="True"
+				flavor="chromeweb"
+				hasfocus="False"
+				index="2"
+				prefcap="pathtag"
+				rect="1578,499,15,24"
+				role="unknown"
+				snapElem=""
+				valid="True"
+				visible="True">
+					<attribute
+					name="draggable"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="hidden"
+					type="System.String">
+						False
+					</attribute>
+					<attribute
+					name="innertext"
+					type="System.String">
+					</attribute>
+					<attribute
+					name="tagname"
+					type="System.String">
+						path
+					</attribute>
+					<dynamicattribute
+					description="Dynamic HTML attribute."
+					name="d"
+					readonly="False"
+					type="System.String">
+					</dynamicattribute>
+				</element>
+				<path>
+					/dom[@domain='shawindustries-ibrmjb-test.fa.ocs.oraclecloud.com']//div[#'clusters-right-nav']/svg/path[3]
+				</path>
+				<robustPath>
+				</robustPath>
+			</info>
+			<helperscreenshot
+			guid="2b642ca1-a106-4d7a-a1c8-56ecc21a7649">
+				/9j/4AAQSkZJRgABAQEAkACQAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9V
+XVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSk
+pKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCAA8ADwDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwChRRRW
+hyhRRRRdFqEnqkFFFFF0Jxkt0AooooJCiiigY6IK0qK5wpYAn0FXb/TvJXzYctH3HXH/ANaqFXbL
+Ujbp5ciPKh4VVGWyeMAd6ysnJ3O11JRpQUW1v+ZSoq5fW8QjS6tnVoZOgHaqdNJKenYmUpyoPmd9
+V+TCiiitDkCiiigBVUuwVRkk4ArVSzS0iiLkGVpoh9PnXgVlIxR1dTgqcirH2mW5vrZpD0mjwB0H
+zCsr2kzt5VKlBprS/XzNHWdKYlrq0Uls7pIh/F6sPf8An9euIrBlDKcg121czrMdlua7s7q3LHmW
+JZF+b/aHPX27/XrS3uZybcOVd7lCiiirOYKKKKBBSoxjkjkUBijq+CcZwQf6UgooHsW7PUZotTW6
+uZMiX5JOyqD0x6AH+ZqvciFbuYWzB4CdyFegz1H4HP4YplFKxTldWYUUUUyD/9k=
+			</helperscreenshot>
+		</mouseitem>
+	</recorditems>
+	<repository
+	id="03858f67-7d04-48a3-8f9e-15cabfa217f8"
+	name="OracleApplicationsCloud_SHAWIndustriesRepository"
+	relativepath="OracleApplicationsCloud_SHAWIndustriesRepository.rxrep">
+		<codegen
+		classname="OracleApplicationsCloud_SHAWIndustriesRepository"
+		namespace="OracleApplicationsCloud_SHAWIndustries">
+		</codegen>
+		<rootfolder
+		id="210a7791-1004-488a-90e4-94830b29b804"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		RightArrowbarClick.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

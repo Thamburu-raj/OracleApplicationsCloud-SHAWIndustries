@@ -1,0 +1,34 @@
+﻿<Properties>
+  <Array name="active">
+    <Element value="Supplier.rxrec" />
+  </Array>
+  <Array name="bookmarks" />
+  <Array name="files">
+    <Element value="Supplier.rxrec" />
+    <Element value="SupplierItemSelection.rxrec" />
+    <Element value="OracleApplicationsCloud_SHAWIndustries.rxtst" />
+    <Element value="Price.rxrec" />
+    <Element value="CartItemSelection.rxrec" />
+    <Element value="HomeNavbar.rxrec" />
+    <Element value="EnterPriceValue.rxrec" />
+    <Element value="EnterItemDetails.rxrec" />
+    <Element value="CreateAndContinueButton.rxrec" />
+    <Element value="ItemSelection.rxrec" />
+    <Element value="RequisitionIdStore.UserCode.cs" />
+    <Element value="RequisitionIdStore.rxrec" />
+    <Element value="PurchaseRequisitionsModule.rxrec" />
+    <Element value="RightArrowbarClick.rxrec" />
+    <Element value="SubmitButton.rxrec" />
+    <Element value="SelectEnterRequisitionLineOption.rxrec" />
+  </Array>
+  <Properties name="projectSavedData">
+    <Array name="recentusercodeselections">
+      <Element value="OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.RequisitionIdText()" />
+      <Element value="OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.RequisitionIdText()" />
+      <Element value="OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.RequisitionId()" />
+      <Element value="OracleApplicationsCloud_SHAWIndustries.RequisitionIdCaptureSteps.RequisitionIdDetails()" />
+      <Element value="OracleApplicationsCloud_SHAWIndustries.RequisitionIdCaptureSteps.RequisitionIdText()" />
+      <Element value="OracleApplicationsCloud_SHAWIndustries.RequisitionIdCaptureSteps.RequisitionId()" />
+    </Array>
+  </Properties>
+</Properties>

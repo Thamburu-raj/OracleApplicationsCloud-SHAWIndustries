@@ -1,0 +1,1305 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OracleApplicationsCloud-SHAWIndustries</name>
+    </assembly>
+    <members>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.CartItemSelection">
+             <summary>
+            The CartItemSelection recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.CartItemSelection.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CartItemSelection.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.CartItemSelection.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CartItemSelection.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.CartItemSelection.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CartItemSelection.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CartItemSelection.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.CloseBrowser">
+             <summary>
+            The CloseBrowser recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.CloseBrowser.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CloseBrowser.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.CloseBrowser.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CloseBrowser.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.CloseBrowser.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CloseBrowser.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CloseBrowser.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.SelectEnterRequisitionLineOption">
+             <summary>
+            The SelectEnterRequisitionLineOption recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.SelectEnterRequisitionLineOption.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SelectEnterRequisitionLineOption.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.SelectEnterRequisitionLineOption.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SelectEnterRequisitionLineOption.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.SelectEnterRequisitionLineOption.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SelectEnterRequisitionLineOption.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SelectEnterRequisitionLineOption.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.HomeNavbar">
+             <summary>
+            The HomeNavbar recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.HomeNavbar.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.HomeNavbar.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.HomeNavbar.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.HomeNavbar.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.HomeNavbar.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.HomeNavbar.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.HomeNavbar.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.EnterItemDetails">
+             <summary>
+            The EnterItemDetails recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.EnterItemDetails.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.EnterItemDetails.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.EnterItemDetails.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.EnterItemDetails.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.EnterItemDetails.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.EnterItemDetails.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.EnterItemDetails.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.ItemSelection">
+             <summary>
+            The ItemSelection recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.ItemSelection.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.ItemSelection.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.ItemSelection.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.ItemSelection.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.ItemSelection.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.ItemSelection.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.ItemSelection.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.Login">
+             <summary>
+            The Login recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.Login.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Login.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.Login.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.Login.UserID">
+            <summary>
+            Gets or sets the value of variable UserID.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.Login.Password">
+            <summary>
+            Gets or sets the value of variable Password.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Login.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.Login.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Login.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.Login.Pt1UIScil1u_Screenshot2">
+            <summary>
+            DO NOT REFERENCE THIS CODE  - auto generated
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.Login.Pt1UIScil1u_Screenshot2_Options">
+            <summary>
+            DO NOT REFERENCE THIS CODE  - auto generated
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Login.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.MoreActions">
+             <summary>
+            The MoreActions recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.MoreActions.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.MoreActions.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.MoreActions.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.MoreActions.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.MoreActions.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.MoreActions.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.MoreActions.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.NotesSection">
+             <summary>
+            The NotesSection recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.NotesSection.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.NotesSection.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.NotesSection.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.NotesSection.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.NotesSection.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.NotesSection.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.NotesSection.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OpenBrowser">
+             <summary>
+            The OpenBrowser recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.OpenBrowser.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OpenBrowser.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OpenBrowser.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OpenBrowser.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.OpenBrowser.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OpenBrowser.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OpenBrowser.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepository">
+            <summary>
+            The class representing the OracleApplicationsCloud_SHAWIndustriesRepository element repository.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepository.Instance">
+            <summary>
+            Gets the singleton class instance representing the OracleApplicationsCloud_SHAWIndustriesRepository element repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepository.#ctor">
+            <summary>
+            Repository class constructor.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepository.SelfInfo">
+            <summary>
+            The Self item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepository.ApplicationUnderTest">
+            <summary>
+            The ApplicationUnderTest folder.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepository.SignIn">
+            <summary>
+            The SignIn folder.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepository.WelcomeAnd15MorePagesWorkMicro">
+            <summary>
+            The WelcomeAnd15MorePagesWorkMicro folder.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders">
+            <summary>
+            Inner folder classes.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder">
+            <summary>
+            The ApplicationUnderTestAppFolder folder.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.#ctor(Ranorex.Core.Repository.RepoGenBaseFolder)">
+            <summary>
+            Creates a new ApplicationUnderTest  folder.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.Self">
+            <summary>
+            The Self item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.SelfInfo">
+            <summary>
+            The Self item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.GroupNodeProcurement">
+            <summary>
+            The GroupNodeProcurement item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.GroupNodeProcurementInfo">
+            <summary>
+            The GroupNodeProcurement item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.PurchaseRequisitionsNew">
+            <summary>
+            The PurchaseRequisitionsNew item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.PurchaseRequisitionsNewInfo">
+            <summary>
+            The PurchaseRequisitionsNew item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.EnterRequisitionLine">
+            <summary>
+            The EnterRequisitionLine item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.EnterRequisitionLineInfo">
+            <summary>
+            The EnterRequisitionLine item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.ItemIdInput">
+            <summary>
+            The ItemIdInput item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.ItemIdInputInfo">
+            <summary>
+            The ItemIdInput item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.MD626003">
+            <summary>
+            The MD626003 item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.MD626003Info">
+            <summary>
+            The MD626003 item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.Text">
+            <summary>
+            The Text item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.TextInfo">
+            <summary>
+            The Text item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.OjButtonLabel">
+            <summary>
+            The OjButtonLabel item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.OjButtonLabelInfo">
+            <summary>
+            The OjButtonLabel item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.OjButtonLabel1">
+            <summary>
+            The OjButtonLabel1 item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.OjButtonLabel1Info">
+            <summary>
+            The OjButtonLabel1 item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.Checkbox">
+            <summary>
+            The Checkbox item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.CheckboxInfo">
+            <summary>
+            The Checkbox item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.Submit">
+            <summary>
+            The Submit item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.SubmitInfo">
+            <summary>
+            The Submit item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.Pt1CommandLink1">
+            <summary>
+            The Pt1CommandLink1 item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.Pt1CommandLink1Info">
+            <summary>
+            The Pt1CommandLink1 item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.SomePathTag">
+            <summary>
+            The SomePathTag item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.SomePathTagInfo">
+            <summary>
+            The SomePathTag item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.ButtonLabelLayoutStylesContainer1g78m">
+            <summary>
+            The ButtonLabelLayoutStylesContainer1g78m item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.ButtonLabelLayoutStylesContainer1g78mInfo">
+            <summary>
+            The ButtonLabelLayoutStylesContainer1g78m item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.OjSse2HPageSubtitle">
+            <summary>
+            The OjSse2HPageSubtitle item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.OjSse2HPageSubtitleInfo">
+            <summary>
+            The OjSse2HPageSubtitle item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.SupplierNumber1000000001">
+            <summary>
+            The SupplierNumber1000000001 item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.SupplierNumber1000000001Info">
+            <summary>
+            The SupplierNumber1000000001 item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.WelcomeTesterpoicAtshawagentCom">
+            <summary>
+            The WelcomeTesterpoicAtshawagentCom item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.WelcomeTesterpoicAtshawagentComInfo">
+            <summary>
+            The WelcomeTesterpoicAtshawagentCom item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.ClustersRightNav">
+            <summary>
+            The ClustersRightNav folder.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ApplicationUnderTestAppFolder.CheckFormBusyContext">
+            <summary>
+            The CheckFormBusyContext folder.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ClustersRightNavFolder">
+            <summary>
+            The ClustersRightNavFolder folder.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ClustersRightNavFolder.#ctor(Ranorex.Core.Repository.RepoGenBaseFolder)">
+            <summary>
+            Creates a new ClustersRightNav  folder.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ClustersRightNavFolder.Self">
+            <summary>
+            The Self item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ClustersRightNavFolder.SelfInfo">
+            <summary>
+            The Self item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ClustersRightNavFolder.SomePathTag2">
+            <summary>
+            The SomePathTag2 item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ClustersRightNavFolder.SomePathTag2Info">
+            <summary>
+            The SomePathTag2 item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ClustersRightNavFolder.SomePathTag1">
+            <summary>
+            The SomePathTag1 item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.ClustersRightNavFolder.SomePathTag1Info">
+            <summary>
+            The SomePathTag1 item info.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder">
+            <summary>
+            The CheckFormBusyContextFolder folder.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.#ctor(Ranorex.Core.Repository.RepoGenBaseFolder)">
+            <summary>
+            Creates a new CheckFormBusyContext  folder.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.Self">
+            <summary>
+            The Self item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.SelfInfo">
+            <summary>
+            The Self item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.OjTextareaCounterContainerOjTextFi">
+            <summary>
+            The OjTextareaCounterContainerOjTextFi item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.OjTextareaCounterContainerOjTextFiInfo">
+            <summary>
+            The OjTextareaCounterContainerOjTextFi item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.OjTextareaCounterContainerOjTextFi1">
+            <summary>
+            The OjTextareaCounterContainerOjTextFi1 item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.OjTextareaCounterContainerOjTextFi1Info">
+            <summary>
+            The OjTextareaCounterContainerOjTextFi1 item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.Text">
+            <summary>
+            The Text item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.CheckFormBusyContextFolder.TextInfo">
+            <summary>
+            The Text item info.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder">
+            <summary>
+            The SignInAppFolder folder.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.#ctor(Ranorex.Core.Repository.RepoGenBaseFolder)">
+            <summary>
+            Creates a new SignIn  folder.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.Self">
+            <summary>
+            The Self item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.SelfInfo">
+            <summary>
+            The Self item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.Userid">
+            <summary>
+            The Userid item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.UseridInfo">
+            <summary>
+            The Userid item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.Password">
+            <summary>
+            The Password item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.PasswordInfo">
+            <summary>
+            The Password item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.BtnActive">
+            <summary>
+            The BtnActive item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.SignInAppFolder.BtnActiveInfo">
+            <summary>
+            The BtnActive item info.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder">
+            <summary>
+            The WelcomeAnd15MorePagesWorkMicroAppFolder folder.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.#ctor(Ranorex.Core.Repository.RepoGenBaseFolder)">
+            <summary>
+            Creates a new WelcomeAnd15MorePagesWorkMicro  folder.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.Pt1UIScil1uInfoClass">
+            <summary>
+            The Pt1UIScil1uInfoClass folder.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.Pt1UIScil1uInfoClass.#ctor(Ranorex.Core.Repository.RepoGenBaseFolder)">
+            <summary>
+            Pt1UIScil1uInfoClass class constructor.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.Pt1UIScil1uInfoClass.GetScreenshot2">
+            <summary>
+            Gets the Screenshot2 item image.
+            </summary>
+            <returns>The Screenshot2 image.</returns>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.Pt1UIScil1uInfoClass.GetScreenshot2(System.Drawing.Rectangle)">
+            <summary>
+            Gets the Screenshot2 item image.
+            </summary>
+            <param name="cropRect">The bounds of the sub-image to return.</param>
+            <returns>The cropped image.</returns>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.Self">
+            <summary>
+            The Self item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.SelfInfo">
+            <summary>
+            The Self item info.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.Pt1UIScil1u">
+            <summary>
+            The Pt1UIScil1u item.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.OracleApplicationsCloud_SHAWIndustriesRepositoryFolders.WelcomeAnd15MorePagesWorkMicroAppFolder.Pt1UIScil1uInfo">
+            <summary>
+            The Pt1UIScil1u item info.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.Price">
+             <summary>
+            The Price recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.Price.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Price.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.Price.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Price.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.Price.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Price.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Price.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.EnterPriceValue">
+             <summary>
+            The EnterPriceValue recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.EnterPriceValue.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.EnterPriceValue.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.EnterPriceValue.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.EnterPriceValue.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.EnterPriceValue.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.EnterPriceValue.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.EnterPriceValue.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.ProcurementTab">
+             <summary>
+            The ProcurementTab recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.ProcurementTab.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.ProcurementTab.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.ProcurementTab.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.ProcurementTab.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.ProcurementTab.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.ProcurementTab.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.ProcurementTab.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.PurchaseRequisitionsModule">
+             <summary>
+            The PurchaseRequisitionsModule recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.PurchaseRequisitionsModule.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.PurchaseRequisitionsModule.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.PurchaseRequisitionsModule.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.PurchaseRequisitionsModule.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.PurchaseRequisitionsModule.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.PurchaseRequisitionsModule.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.PurchaseRequisitionsModule.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.SubmitButton">
+             <summary>
+            The SubmitButton recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.SubmitButton.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SubmitButton.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.SubmitButton.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.SubmitButton.RequisitionId">
+            <summary>
+            Gets or sets the value of variable RequisitionId.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SubmitButton.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.SubmitButton.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SubmitButton.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SubmitButton.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore">
+             <summary>
+            The RequisitionIdStore recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.RequisitionId">
+            <summary>
+            Gets or sets the value of variable RequisitionId.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton">
+             <summary>
+            The CreateAndContinueButton recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton.RequisitionId">
+            <summary>
+            Gets or sets the value of variable RequisitionId.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.CreateAndContinueButton.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.RightArraowbarClick">
+             <summary>
+            The RightArrowbarClick recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.RightArraowbarClick.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RightArraowbarClick.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.RightArraowbarClick.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RightArraowbarClick.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.RightArraowbarClick.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RightArraowbarClick.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RightArraowbarClick.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.RightArrowbarClick.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.Supplier">
+             <summary>
+            The Supplier recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.Supplier.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Supplier.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.Supplier.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Supplier.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.Supplier.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Supplier.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.Supplier.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.SupplierItemSelection">
+             <summary>
+            The SupplierItemSelection recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.SupplierItemSelection.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SupplierItemSelection.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.SupplierItemSelection.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SupplierItemSelection.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.SupplierItemSelection.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SupplierItemSelection.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.SupplierItemSelection.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:OracleApplicationsCloud_SHAWIndustries.UpdateButton">
+             <summary>
+            The UpdateButton recording.
+             </summary>
+        </member>
+        <member name="F:OracleApplicationsCloud_SHAWIndustries.UpdateButton.repo">
+            <summary>
+            Holds an instance of the OracleApplicationsCloud_SHAWIndustriesRepository repository.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.UpdateButton.#ctor">
+            <summary>
+            Constructs a new instance.
+            </summary>
+        </member>
+        <member name="P:OracleApplicationsCloud_SHAWIndustries.UpdateButton.Instance">
+            <summary>
+            Gets a static instance of this recording.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.UpdateButton.Start">
+            <summary>
+            Starts the replay of the static recording <see cref="P:OracleApplicationsCloud_SHAWIndustries.UpdateButton.Instance"/>.
+            </summary>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.UpdateButton.Ranorex#Core#Testing#ITestModule#Run">
+            <summary>
+            Performs the playback of actions in this recording.
+            </summary>
+            <remarks>You should not call this method directly, instead pass the module
+            instance to the <see cref="M:Ranorex.Core.Testing.TestModuleRunner.Run(Ranorex.Core.Testing.ITestModule)"/> method
+            that will in turn invoke this method.</remarks>
+        </member>
+        <member name="M:OracleApplicationsCloud_SHAWIndustries.UpdateButton.Init">
+            <summary>
+            This method gets called right after the recording has been started.
+            It can be used to execute recording specific initialization code.
+            </summary>
+        </member>
+        <member name="T:__RxMain.__RxProgram">
+            <summary>
+            Modified Program class that ensures that the Ranorex System gets initialized and cleaned up
+            correctly. This file is auto-generated during project build. This class will invoke the
+            original 'Main' method implementation as needed.
+            </summary>
+        </member>
+        <member name="M:__RxMain.__RxProgram.Main(System.String[])">
+            <summary>
+            The entry point of the application.
+            </summary>
+            <param name="args">Contains any number of command line arguments.</param>
+            <returns>The return value of the projects original 'Main' implementation.</returns>
+        </member>
+    </members>
+</doc>

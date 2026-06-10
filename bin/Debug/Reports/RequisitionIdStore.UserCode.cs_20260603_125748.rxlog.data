@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report
+	progress="">
+	<activity
+		result="Failed"
+		duration="11.3s"
+		durationms="11302"
+		type="root"
+		rid="2163792e71ca970"
+		totalerrorcount="1"
+		totalwarningcount="0"
+		totalsuccesstestcasecount="0"
+		totalfailedtestcasecount="0"
+		totalblockedtestcasecount="0"
+		childsuccesscount="0"
+		childfailedcount="0"
+		childblockedcount="0"
+		totalsuccesscount="0"
+		totalfailedcount="0"
+		totalblockedcount="0"
+		totalmaintenancemodecount="0"
+		user="VF189LV"
+		rxversion="12.7.4.0"
+		host="IN3331791W2"
+		osversion="Windows 11 64bit"
+		runtimeversion="4.0.30319.42000"
+		procarch="32bit"
+		oslanguage="en-US"
+		dtnlanguage="en-IN"
+		screenresolution="1920x1080"
+		timestamp="03-06-2026 12:57:52"
+		timestampiso="2026-06-03T07:27:52"
+		endtime="03-06-2026 12:58:03"
+		timeoutfactor="1"
+		runid=""
+		sutversion=""
+		module="RequisitionIdStore">
+		<detail>
+			RequisitionIdStore
+		</detail>
+		<errormessage>
+			The method or operation is not implemented.
+		</errormessage>
+		<varbindings>
+		</varbindings>
+		<item
+			timeRelativeToTestSuiteStartTime="00:11.193"
+			timeRelativeToTestModuleStartTime="00:11.193"
+			timeWallClock="12:58:03"
+			time="00:11.193"
+			level="Error"
+			category="Module"
+			errimg="images_Requisit_8d179d0c\Requisit_8d179d0c_7265662c_trace.jpg"
+			errthumb="images_Requisit_8d179d0c\Requisit_8d179d0c_7265662c_trace_thumb.jpg">
+			<message>
+				The method or operation is not implemented.
+			</message>
+			<metainfo
+				stacktrace="   at OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.RequisitionId() in C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\RequisitionIdStore.UserCode.cs:line 39
+   at OracleApplicationsCloud_SHAWIndustries.RequisitionIdStore.Ranorex.Core.Testing.ITestModule.Run() in C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\RequisitionIdStore.cs:line 82
+   at Ranorex.Core.Testing.TestModuleLeaf.RunInternal(DataContext parentDataContext, Int32 iteration, Int32 iterationCount, Boolean skipIteration)"
+				codefile="C:\Users\VF189LV\Documents\Ranorex\RanorexStudioProjects\OracleApplicationsCloud-SHAWIndustries\OracleApplicationsCloud-SHAWIndustries\RequisitionIdStore.UserCode.cs"
+				codeline="39"
+				loglvl="Error">
+			</metainfo>
+		</item>
+	</activity>
+</report>
