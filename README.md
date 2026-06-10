@@ -1,0 +1,2 @@
+# OracleApplicationsCloud-SHAWIndustries
+Ranorex project
